@@ -10,7 +10,7 @@ const DATA_FILE = path.join(ROOT, "data.json");
 const SOURCES = {
   h123: "https://hack123.henryht.sh/mcp-data.json",
   aibetas: "https://www.aibetas.com/",
-  devpost: "https://devpost.com/hackathons",
+  devpost: "https://devpost.com/api/hackathons",   // 网页版有 Cloudflare 验证，公开 API 稳定
   kaggle: "https://www.kaggle.com/competitions",
   waytoagi: "https://events.waytoagi.com/"
 };
