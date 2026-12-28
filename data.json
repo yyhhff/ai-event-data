@@ -7,7 +7,7 @@
   "sourceStatus": {
     "h123": "ok",
     "aibetas": "ok",
-    "devpost": "fail:https://devpost.com/hackathons -> 403",
+    "devpost": "ok",
     "kaggle": "ok",
     "waytoagi": "ok"
   },
