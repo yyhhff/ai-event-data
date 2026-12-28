@@ -198,6 +198,16 @@ async function main() {
   const tmp = DATA_FILE + ".tmp";
   fs.writeFileSync(tmp, JSON.stringify(out, null, 2), "utf8");
   fs.renameSync(tmp, DATA_FILE);
+  const srcLine = Object.entries(status).map(([k, v]) => k + ":" + (v === "ok" ? "ok" : "异常")).join(" · ");
+  const summary = [
+    "## 赛寻 · AI 赛事决策台 " + today + " 刷新摘要",
+    "> 当前收录 **" + DATA.length + " 场**；临近截止(≤7天) **" + near.length + " 场**",
+    "> 新增 **" + added.length + " 场** / 移除 **" + removed + " 场** / 校正 **" + corrected + " 处**",
+    "> 来源：" + srcLine + "；黑123：" + h123Stat,
+    "**新增赛事**：" + (added.length ? added.slice(0, 8).join("、") : "无"),
+    "[打开决策台](https://ai-event-dashboard.app.workbuddy.host/?sharecode=YPPVFMUOJ2)"
+  ].join("\n\n") + "\n";
+  fs.writeFileSync(path.join(ROOT, "summary.md"), summary, "utf8");
   console.log(JSON.stringify({ date: today, total: DATA.length, added: added.length, removed, corrected, near: near.length, h123Stat, status, addedNames: added }));
 }
 main().catch(e => { console.error(e); process.exit(1); });
