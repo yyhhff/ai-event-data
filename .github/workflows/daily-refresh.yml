@@ -1,0 +1,25 @@
+name: Daily AI Event Data Refresh
+on:
+  schedule:
+    - cron: '0 0 * * *'   # 北京时间每天 08:00
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch sources and rebuild data.json
+        run: node cloud-refresh.js
+      - name: Commit and push when data changed
+        run: |
+          if git diff --quiet data.json; then echo "data.json unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "chore: daily refresh $(date -u +%F)"
+          git push
