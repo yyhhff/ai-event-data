@@ -1,5 +1,8 @@
 name: Daily AI Event Data Refresh
 on:
+  push:
+    branches: [main]
+    paths-ignore: ['data.json']   # 避免 Actions 自身提交触发循环
   schedule:
     - cron: '0 0 * * *'   # 北京时间每天 08:00
   workflow_dispatch:
