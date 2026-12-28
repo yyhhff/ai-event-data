@@ -2869,6 +2869,69 @@
       "link": "https://hack123.henryht.sh/h/edth-delft-2027",
       "orgType": "intl",
       "studentOnly": false
+    },
+    {
+      "name": "European Defense Tech Hackathon – London",
+      "org": "欧洲防务科技中心（EDTH）",
+      "prize": "官方页暂未公布具体奖池，紧接 5 月 20 日 Rare Founders 伦敦防务 Demo Day 举办，连接投资人与政府生态",
+      "pv": 0,
+      "ddl": "2027-05-21",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线下",
+      "tags": [
+        "线下",
+        "国际",
+        "AI应用",
+        "机器人",
+        "硬件",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/edth-london-2027",
+      "orgType": "other",
+      "studentOnly": false
+    },
+    {
+      "name": "Grok Build Hackathon Alicante",
+      "org": "Grok Build Hackathon Alica",
+      "prize": "现场提供 Grok Build 额度并评选优胜队伍，具体奖金金额未单列",
+      "pv": 0,
+      "ddl": "2027-02-20",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线下",
+      "tags": [
+        "线下",
+        "国际",
+        "AI",
+        "开发者工具",
+        "智能体",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/grok-build-hackathon-alicante-2027",
+      "orgType": "other",
+      "studentOnly": false
+    },
+    {
+      "name": "Transform Banking Operations with AI",
+      "org": "Transform Banking Operatio",
+      "prize": "官方页注明设有优胜奖项与奖励，具体金额暂未公布",
+      "pv": 0,
+      "ddl": "2027-02-22",
+      "cat": "黑客松",
+      "region": "国内",
+      "form": "线下",
+      "tags": [
+        "线下",
+        "国内",
+        "AI",
+        "智能体",
+        "金融",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/wonderful-banking-ai-hackathon-hk-2027",
+      "orgType": "other",
+      "studentOnly": false
     }
   ],
   "DETAIL": {
@@ -3632,6 +3695,24 @@
       "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-04-09 截止）",
       "res": "官方页暂未公布具体奖池，入选团队周日 Demo Day 面向防务科技投资人、公共部门与行业专家展示",
       "req": "欧洲防务科技中心（EDTH）在荷兰代尔夫特举办的 3 天线下防务与军民两用科技黑客松，预计汇聚 200+ 名欧洲及国际开发者现场造原型。可选择主办方准备的实战赛题或自带项目，由具备一线经验的导师全程反馈，目标直指真实部署落地；周五 13:00 开赛至周日 17:00 CEST 举行 Demo Day，报名免费但需团队审核",
+      "free": 1
+    },
+    "European Defense Tech Hackathon – London": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-05-21 截止）",
+      "res": "官方页暂未公布具体奖池，紧接 5 月 20 日 Rare Founders 伦敦防务 Demo Day 举办，连接投资人与政府生态",
+      "req": "欧洲防务科技中心（EDTH）联合 Rare Founders 与东伦敦大学在伦敦金融城举办的 3 天线下黑客松，200 名工程师与创业者围绕无人机、地面机器人、边缘 AI 与抗干扰通信打造可运行原型。紧接 5 月 20 日伦敦大型防务 Demo Day 举行，聚焦无人机、地面机器人、边缘计算与韧性通信等硬核方向；周五 12:00 开赛至周日 16:00 BST 结束，所有申请由 EDTH 团队审核",
+      "free": 1
+    },
+    "Grok Build Hackathon Alicante": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-20 截止）",
+      "res": "现场提供 Grok Build 额度并评选优胜队伍，具体奖金金额未单列",
+      "req": "SpaceXSI 社区大使在西班牙阿利坎特 ULab 组织的 Grok Build 一日线下黑客松，提供开发额度，新手与资深开发者均可到场组队实战。紧凑半日赛制——15:00 签到领额度、15:30 破冰组队、16:00—18:00 两小时集中开发、18:00 每队 3 分钟现场 Demo 并评出优胜者；免费参加，Luma 已有 70 人报名",
+      "free": 1
+    },
+    "Transform Banking Operations with AI": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-22 截止）",
+      "res": "官方页注明设有优胜奖项与奖励，具体金额暂未公布",
+      "req": "面向金融科技与工程开发者的香港 3 天线下黑客松，围绕真实银行业务场景，使用 Wonderful 平台打造可落地的 AI 智能体方案。三天赛程分工清晰——Day 1 行业嘉宾分享与痛点破题、Day 2 在 Wonderful 专家支持下全天开发、Day 3 演示评奖；评委阵容覆盖汇丰（HSBC）、AWS、麦肯锡、高盛、香港银行学会（HKIB）及 DALA",
       "free": 1
     }
   },
@@ -4651,6 +4732,30 @@
       "d": 3,
       "cr": 0,
       "tip": "European Defense Tech （自动核验）奖品以官方为准；2027-04-09截止，线下国际，费用与细则见主办方页"
+    },
+    "European Defense Tech Hackathon – London": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "European Defense Tech （自动核验）奖品以官方为准；2027-05-21截止，线下国际，费用与细则见主办方页"
+    },
+    "Grok Build Hackathon Alicante": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "Grok Build Hackathon A（自动核验）奖品以官方为准；2027-02-20截止，线下国际，费用与细则见主办方页"
+    },
+    "Transform Banking Operations with AI": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "Transform Banking Oper（自动核验）奖品以官方为准；2027-02-22截止，线下国内，费用与细则见主办方页"
     }
   }
 }
