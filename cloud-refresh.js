@@ -204,6 +204,13 @@ async function main() {
     return s ? Math.round((s.c * 0.30 + s.y * 0.25 + s.cp * 0.25 + s.d * 0.20) * 20) : 60;
   };
   const addedSet = new Set(added);
+  const NOISE = /奖池|积分|实物|现金|门槛|不含|含留存|社媒传播|双奖池|新手|线上|线下|仅学生|免费|官方|截止|美元|人民币|USDT|额度|平台|推广/i;
+  const topicOf = x => {
+    const tags = (x.tags || []).filter(t => !NOISE.test(t)).slice(0, 4);
+    const req = String(DETAIL[x.name]?.req || "");
+    const m = req.match(/(?:须用|基于|用|提交|围绕|面向)[^。；]{4,70}/);
+    return [x.cat, ...tags].filter(Boolean).join(" · ") + (m ? "；" + m[0].replace(/[，,]$/, "").slice(0, 60) : "");
+  };
   const picks = DATA.filter(x => (SCORE[x.name]?.cr || 0) >= 1 && !x.studentOnly && dayDiff(x.ddl, today) >= 0)
     .sort((a, b) => scoreOf(b) - scoreOf(a) || a.ddl.localeCompare(b.ddl)).slice(0, 3);
   const lines = ["## 为你精选 · " + today, ""];
@@ -211,6 +218,7 @@ async function main() {
     picks.forEach((x, i) => {
       const badge = addedSet.has(x.name) ? " · 新上" : "";
       lines.push("**" + (i + 1) + ". [" + x.name + "](" + x.link + ")**（" + scoreOf(x) + "分" + badge + "）");
+      lines.push("> 方向：" + topicOf(x));
       lines.push("> " + String(x.prize || "").slice(0, 120) + " ｜ " + x.ddl.slice(5) + " 截止 ｜ 送免费积分");
       if (SCORE[x.name]?.tip) lines.push("> " + SCORE[x.name].tip.slice(0, 110));
     });
