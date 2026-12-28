@@ -152,7 +152,7 @@ async function main() {
     .sort((a, b) => (b.added || "").localeCompare(a.added || "") || (b.prize?.amount || 0) - (a.prize?.amount || 0))
     .slice(0, MAX_ADD_PER_DAY);
 
-  const added = [], addedItems = [];
+  const added = [];
   for (const h of candidates) {
     const name = cleanName(h.title);
     if (!name || existingNames.has(name)) continue;
@@ -171,7 +171,6 @@ async function main() {
     SCORE[name] = s;
     existingNames.add(name);
     added.push(name);
-    addedItems.push(item);
   }
 
   const cut = today.slice(5);
@@ -199,21 +198,28 @@ async function main() {
   const tmp = DATA_FILE + ".tmp";
   fs.writeFileSync(tmp, JSON.stringify(out, null, 2), "utf8");
   fs.renameSync(tmp, DATA_FILE);
-  const ranked = addedItems.slice().sort((a, b) => (b.pv || 0) - (a.pv || 0));
-  const lines = ["## 新上推荐赛事 · " + today, ""];
-  if (ranked.length) {
-    ranked.forEach((x, i) => {
-      const prize = x.pv > 0 ? "奖池约¥" + x.pv + "万" : "奖品见官方页";
-      lines.push("**" + (i + 1) + ". [" + x.name + "](" + x.link + ")**");
-      lines.push("> " + prize + " ｜ " + x.ddl + " 截止 ｜ " + x.form + " · " + x.region + (x.studentOnly ? " · 仅学生" : ""));
+  // 与页面「为你精选」同口径：只看送免费积分 + 不看学生限定 + 未截止，按推荐指数取 TOP3
+  const scoreOf = x => {
+    const s = SCORE[x.name];
+    return s ? Math.round((s.c * 0.30 + s.y * 0.25 + s.cp * 0.25 + s.d * 0.20) * 20) : 60;
+  };
+  const addedSet = new Set(added);
+  const picks = DATA.filter(x => (SCORE[x.name]?.cr || 0) >= 1 && !x.studentOnly && dayDiff(x.ddl, today) >= 0)
+    .sort((a, b) => scoreOf(b) - scoreOf(a) || a.ddl.localeCompare(b.ddl)).slice(0, 3);
+  const lines = ["## 为你精选 · " + today, ""];
+  if (picks.length) {
+    picks.forEach((x, i) => {
+      const badge = addedSet.has(x.name) ? " · 新上" : "";
+      lines.push("**" + (i + 1) + ". [" + x.name + "](" + x.link + ")**（" + scoreOf(x) + "分" + badge + "）");
+      lines.push("> " + String(x.prize || "").slice(0, 120) + " ｜ " + x.ddl.slice(5) + " 截止 ｜ 送免费积分");
+      if (SCORE[x.name]?.tip) lines.push("> " + SCORE[x.name].tip.slice(0, 110));
     });
   } else {
-    lines.push("今日无新上赛事。");
+    lines.push("当前筛选下暂无推荐赛事。");
   }
-  lines.push("", "[查看全部赛事与详情](https://ai-event-dashboard.app.workbuddy.host/?sharecode=YPPVFMUOJ2)");
+  lines.push("", "[打开决策台](https://ai-event-dashboard.app.workbuddy.host/?sharecode=YPPVFMUOJ2)");
   const bad = Object.keys(status).filter(k => status[k] !== "ok");
   if (bad.length) lines.push("> 来源异常：" + bad.join("、") + "（已容错跳过）");
-  lines.push("> 新上条目为自动核验，报名前请复核主办方页。");
   const summary = lines.join("\n") + "\n";
   fs.writeFileSync(path.join(ROOT, "summary.md"), summary, "utf8");
   console.log(JSON.stringify({ date: today, total: DATA.length, added: added.length, removed, corrected, near: near.length, h123Stat, status, addedNames: added }));
