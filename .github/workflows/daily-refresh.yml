@@ -26,3 +26,4 @@ jobs:
           git add data.json
           git commit -m "chore: daily refresh $(date -u +%F)"
           git push
+          curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/data.json" || true
