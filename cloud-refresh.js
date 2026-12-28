@@ -152,7 +152,7 @@ async function main() {
     .sort((a, b) => (b.added || "").localeCompare(a.added || "") || (b.prize?.amount || 0) - (a.prize?.amount || 0))
     .slice(0, MAX_ADD_PER_DAY);
 
-  const added = [];
+  const added = [], addedItems = [];
   for (const h of candidates) {
     const name = cleanName(h.title);
     if (!name || existingNames.has(name)) continue;
@@ -171,6 +171,7 @@ async function main() {
     SCORE[name] = s;
     existingNames.add(name);
     added.push(name);
+    addedItems.push(item);
   }
 
   const cut = today.slice(5);
@@ -198,15 +199,22 @@ async function main() {
   const tmp = DATA_FILE + ".tmp";
   fs.writeFileSync(tmp, JSON.stringify(out, null, 2), "utf8");
   fs.renameSync(tmp, DATA_FILE);
-  const srcLine = Object.entries(status).map(([k, v]) => k + ":" + (v === "ok" ? "ok" : "异常")).join(" · ");
-  const summary = [
-    "## 赛寻 · AI 赛事决策台 " + today + " 刷新摘要",
-    "> 当前收录 **" + DATA.length + " 场**；临近截止(≤7天) **" + near.length + " 场**",
-    "> 新增 **" + added.length + " 场** / 移除 **" + removed + " 场** / 校正 **" + corrected + " 处**",
-    "> 来源：" + srcLine + "；黑123：" + h123Stat,
-    "**新增赛事**：" + (added.length ? added.slice(0, 8).join("、") : "无"),
-    "[打开决策台](https://ai-event-dashboard.app.workbuddy.host/?sharecode=YPPVFMUOJ2)"
-  ].join("\n\n") + "\n";
+  const ranked = addedItems.slice().sort((a, b) => (b.pv || 0) - (a.pv || 0));
+  const lines = ["## 新上推荐赛事 · " + today, ""];
+  if (ranked.length) {
+    ranked.forEach((x, i) => {
+      const prize = x.pv > 0 ? "奖池约¥" + x.pv + "万" : "奖品见官方页";
+      lines.push("**" + (i + 1) + ". [" + x.name + "](" + x.link + ")**");
+      lines.push("> " + prize + " ｜ " + x.ddl + " 截止 ｜ " + x.form + " · " + x.region + (x.studentOnly ? " · 仅学生" : ""));
+    });
+  } else {
+    lines.push("今日无新上赛事。");
+  }
+  lines.push("", "[查看全部赛事与详情](https://ai-event-dashboard.app.workbuddy.host/?sharecode=YPPVFMUOJ2)");
+  const bad = Object.keys(status).filter(k => status[k] !== "ok");
+  if (bad.length) lines.push("> 来源异常：" + bad.join("、") + "（已容错跳过）");
+  lines.push("> 新上条目为自动核验，报名前请复核主办方页。");
+  const summary = lines.join("\n") + "\n";
   fs.writeFileSync(path.join(ROOT, "summary.md"), summary, "utf8");
   console.log(JSON.stringify({ date: today, total: DATA.length, added: added.length, removed, corrected, near: near.length, h123Stat, status, addedNames: added }));
 }
