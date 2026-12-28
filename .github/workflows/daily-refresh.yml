@@ -1,3 +1,4 @@
+# 每日抓取赛事数据并推送摘要到企业微信群
 name: Daily AI Event Data Refresh
 on:
   push:
