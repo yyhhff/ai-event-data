@@ -3361,6 +3361,29 @@
       "res": "前五名每队成员Kaggle周边（无现金）",
       "req": "训练Pokémon TCG AI Agent；每日5次提交、仅最新2个有效；交≤197.7MiB tar.gz（main.py+deck.csv）；01-01报名、01-08最终提交",
       "free": 1
+    },
+    {
+      "name": "GENESIS 6 (2027)",
+      "orgType": "other",
+      "studentOnly": true,
+      "org": "Army Institute of Technology Pune GDXR Club",
+      "prize": "₹60,000现金（Main ₹17,500/₹15,000/₹12,500；VR ₹10,000/₹5,000）",
+      "pv": 0.5,
+      "ddl": "2027-02-20",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上+线下",
+      "tags": [
+        "仅学生",
+        "游戏开发",
+        "VR",
+        "日期待官方复核"
+      ],
+      "link": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+      "cost": "免费；线上第一轮+浦那AIT校园24小时线下决赛，差旅自理",
+      "res": "₹60,000现金（约¥0.5万）+周边/导师/证书",
+      "req": "面向本科与研究生、1-4人跨校组队；Main可用Unity/Unreal/Godot/WebGL，VR须Meta Quest/PCVR；黑123摘要称第一轮02-02至02-20、决赛03-05至03-06，官方Unstop动态页未抓取，日期须报名前复核",
+      "free": 1
     }
   ],
   "DETAIL": {
@@ -4244,6 +4267,12 @@
       "cost": "免费；Kaggle账号；需本地训练/强化学习",
       "res": "前五名每队成员Kaggle周边（无现金）",
       "req": "训练Pokémon TCG AI Agent；每日5次提交、仅最新2个有效；交≤197.7MiB tar.gz（main.py+deck.csv）；01-01报名、01-08最终提交",
+      "free": 1
+    },
+    "GENESIS 6 (2027)": {
+      "cost": "免费；线上第一轮+浦那AIT校园24小时线下决赛，差旅自理",
+      "res": "₹60,000现金（约¥0.5万）+周边/导师/证书",
+      "req": "面向本科与研究生、1-4人跨校组队；Main可用Unity/Unreal/Godot/WebGL，VR须Meta Quest/PCVR；黑123摘要称第一轮02-02至02-20、决赛03-05至03-06，官方Unstop动态页未抓取，日期须报名前复核",
       "free": 1
     }
   },
@@ -5423,6 +5452,14 @@
       "d": 2,
       "cr": 0,
       "tip": "Pokémon TCG AI Agent赛前五名周边无现金；强化学习门槛高，01-08截止"
+    },
+    "GENESIS 6 (2027)": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 3,
+      "cr": 0,
+      "tip": "AIT浦那学生游戏/VR赛₹60,000≈¥0.5万；第一轮按02-20、官方日期待复核"
     }
   }
 }
