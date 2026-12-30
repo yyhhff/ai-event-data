@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-29",
-  "verifyDate": "2026-12-29",
-  "cutDate": "12-29",
-  "h123Stat": "204 场报名中、本周截止 30 场",
-  "nearText": "DragonX Global Silicon Ch…(12-29)、「江河交汇·诗意镇江」长江大运河文化 AI 短视频…/Build for Illinois 2027/VNPT AI Hackathon – Sover…(12-30)、FlovaAI × HappyWan × 阿里云 …/知乎知学堂大模型挑战赛：复杂表格识别与内容理解/EasyEDA Spark 2026/HackTheFashion Global'26/新加坡具身 AI 挑战赛 · 制造业 2026(12-31)、YAI 新加坡青年 AI 黑客松 26/27 赛季/Lockdown：AI 编程 Agent 越狱挑战/Virtax Holiday Hackathon/GENESIS Winter 2027(01-02)、智赋香江 AI 智能体应用大赛/华为算法挑战赛第 40 期：大规模推理请求内核图在…/宜春 AIGC 创作大赛/ASIA HACKATHON 2027/Winter Data Science Hacka…(01-03)、Build on SGLang 线上黑客松/CADDATHON/Bruno Product Hackathon 2…/NSM AI for Science Hackat…(01-04)、Google 工程智能体挑战赛 Physical-…(01-05)等陆续截止，欲报名请尽快。",
+  "version": "2026-12-30",
+  "verifyDate": "2026-12-30",
+  "cutDate": "12-30",
+  "h123Stat": "206 场报名中、本周截止 32 场",
+  "nearText": "「江河交汇·诗意镇江」长江大运河文化 AI 短视频…/Build for Illinois 2027/VNPT AI Hackathon – Sover…(12-30)、FlovaAI × HappyWan × 阿里云 …/知乎知学堂大模型挑战赛：复杂表格识别与内容理解/EasyEDA Spark 2026/HackTheFashion Global'26/新加坡具身 AI 挑战赛 · 制造业 2026(12-31)、YAI 新加坡青年 AI 黑客松 26/27 赛季/Lockdown：AI 编程 Agent 越狱挑战/Virtax Holiday Hackathon/GENESIS Winter 2027(01-02)、智赋香江 AI 智能体应用大赛/华为算法挑战赛第 40 期：大规模推理请求内核图在…/宜春 AIGC 创作大赛/ASIA HACKATHON 2027/Winter Data Science Hacka…(01-03)、Build on SGLang 线上黑客松/CADDATHON/Bruno Product Hackathon 2…/NSM AI for Science Hackat…(01-04)、Google 工程智能体挑战赛 Physical-…(01-05)、NFL Big Data Bowl 2027/Bytex 开源量化交易引擎黑客松/Pi Next Hackathon(01-06)等陆续截止，欲报名请尽快。",
   "sourceStatus": {
     "h123": "ok",
     "aibetas": "ok",
@@ -2470,29 +2470,6 @@
       "free": 1
     },
     {
-      "name": "DragonX Global Silicon Challenge 2027",
-      "orgType": "other",
-      "studentOnly": false,
-      "org": "DragonX Systems（Unstop）",
-      "prize": "₹10万现金（约¥0.84万）+最高$44,800赞助软件授权（非现金）+VLSI岗位直通面试",
-      "pv": 0.84,
-      "ddl": "2026-12-29",
-      "cat": "开发",
-      "region": "国际",
-      "form": "线上",
-      "tags": [
-        "芯片设计",
-        "VLSI",
-        "含软件授权",
-        "三阶段"
-      ],
-      "link": "https://unstop.com/competitions/dragonx-global-silicon-challenge-2027-international-chip-design-hackathon-dragonx-systems-1862790",
-      "cost": "免费线上报名；需芯片设计/VLSI基础与仿真环境；三阶段约1个月",
-      "res": "₹100,000现金（约¥0.84万）+最高$44,800赞助软件授权（非现金，不计入pv）+Pre-Placement VLSI岗位直通面试",
-      "req": "面向芯片设计/VLSI方向学生与工程师（非仅学生），2-5人组队；12-29 23:59 IST前完成Onboarding、12-30公布赛题、01-03交8-10页架构方案，入围后01-12至01-31完成设计与仿真验证",
-      "free": 1
-    },
-    {
       "name": "Future AGI Hacks",
       "orgType": "other",
       "studentOnly": false,
@@ -3009,6 +2986,27 @@
       ],
       "link": "https://hack123.henryht.sh/h/genesis-6-2027",
       "orgType": "other",
+      "studentOnly": false
+    },
+    {
+      "name": "BeyondTomorrow Summit Chapter 02",
+      "org": "BeyondTomorrow Summit Chap",
+      "prize": "1,750 美元现金奖池",
+      "pv": 1.23,
+      "ddl": "2027-01-03",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "线上",
+        "国际",
+        "金融科技",
+        "医疗健康",
+        "AI应用",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/beyondtomorrow-summit-2027",
+      "orgType": "platform",
       "studentOnly": false
     }
   ],
@@ -3667,12 +3665,6 @@
       "req": "全球开发者开放、新手友好，单人或多至4人组队；用CoinStats REST API或MCP Server构建并提交公开GitHub仓库、README徽章与≤3分钟演示视频；01-19报名截止、02-15提交截止",
       "free": 1
     },
-    "DragonX Global Silicon Challenge 2027": {
-      "cost": "免费线上报名；需芯片设计/VLSI基础与仿真环境；三阶段约1个月",
-      "res": "₹100,000现金（约¥0.84万）+最高$44,800赞助软件授权（非现金，不计入pv）+Pre-Placement VLSI岗位直通面试",
-      "req": "面向芯片设计/VLSI方向学生与工程师（非仅学生），2-5人组队；12-29 23:59 IST前完成Onboarding、12-30公布赛题、01-03交8-10页架构方案，入围后01-12至01-31完成设计与仿真验证",
-      "free": 1
-    },
     "Future AGI Hacks": {
       "cost": "免费线上参赛；1-4人组队；约3周",
       "res": "$5,000总奖池+01-09至10导师辅导与初筛+01-16线上决赛展示",
@@ -3815,6 +3807,12 @@
       "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-01 截止）",
       "res": "现金 ₹60,000：Main ₹17,500/₹15,000/₹12,500，VR ₹10,000/₹5,000",
       "req": "。1—4 人组队、可跨校跨专业，面向本科与研究生、免费报名；第一轮线上交可玩版本、玩法视频与源码（2027年2月2日—20日），第二轮 24 小时线下决赛在浦那 AIT 校园（3月5日—6日）；另有 ₹60,000+ 周边、导师与证书等非现金奖励",
+      "free": 1
+    },
+    "BeyondTomorrow Summit Chapter 02": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-01-03 截止）",
+      "res": "1,750 美元现金奖池",
+      "req": "Beyond Tomorrow Summit 在 Devpost 举办的第二届全球线上创新黑客松，聚焦企业服务、金融科技与医疗健康方向，鼓励跨学科、跨国界团队打造可落地的技术方案。不限学历与职业背景，支持 1—5 人自由组队，欢迎跨校与跨国协作，短周期冲刺交付可演示原型",
       "free": 1
     }
   },
@@ -4691,14 +4689,6 @@
       "cr": 2,
       "tip": "CoinStats四赛道API赛$5万奖池主要为订阅估值、现金仅$2千；前250名免费送Standard额度"
     },
-    "DragonX Global Silicon Challenge 2027": {
-      "c": 5,
-      "y": 3,
-      "cp": 5,
-      "d": 2,
-      "cr": 1,
-      "tip": "DragonX国际芯片设计赛₹10万现金+$44,800软件授权；门槛高且12-29 Onboarding截止"
-    },
     "Future AGI Hacks": {
       "c": 5,
       "y": 3,
@@ -4890,6 +4880,14 @@
       "d": 3,
       "cr": 0,
       "tip": "GENESIS 6（自动核验）奖品以官方为准；2027-02-01截止，线上+线下国际，费用与细则见主办方页"
+    },
+    "BeyondTomorrow Summit Chapter 02": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "BeyondTomorrow Summit （自动核验）奖池约¥1.23万；2027-01-03截止，线上国际，费用与细则见主办方页"
     }
   }
 }
