@@ -1,13 +1,13 @@
 {
-  "version": "2026-12-28",
-  "verifyDate": "2026-12-28",
-  "cutDate": "12-28",
-  "h123Stat": "200 场报名中、本周截止 25 场",
-  "nearText": "2026 AIGC 和氏璧奖短视频创作大赛/可灵AI Kling 4.5 Preview 动作…(12-28)、DragonX Global Silicon Ch…(12-29)、「江河交汇·诗意镇江」长江大运河文化 AI 短视频…/Build for Illinois 2027/VNPT AI Hackathon – Sover…(12-30)、FlovaAI × HappyWan × 阿里云 …/知乎知学堂大模型挑战赛：复杂表格识别与内容理解/EasyEDA Spark 2026/HackTheFashion Global'26/新加坡具身 AI 挑战赛 · 制造业 2026(12-31)、YAI 新加坡青年 AI 黑客松 26/27 赛季/Lockdown：AI 编程 Agent 越狱挑战/Virtax Holiday Hackathon(01-02)、智赋香江 AI 智能体应用大赛/华为算法挑战赛第 40 期：大规模推理请求内核图在…/宜春 AIGC 创作大赛/ASIA HACKATHON 2027/Winter Data Science Hacka…(01-03)、Build on SGLang 线上黑客松/CADDATHON/Bruno Product Hackathon 2…/NSM AI for Science Hackat…(01-04)等陆续截止，欲报名请尽快。",
+  "version": "2026-12-30",
+  "verifyDate": "2026-12-30",
+  "cutDate": "12-30",
+  "h123Stat": "206 场报名中、本周截止 32 场",
+  "nearText": "「江河交汇·诗意镇江」长江大运河文化 AI 短视频…/Build for Illinois 2027/VNPT AI Hackathon – Sover…(12-30)、FlovaAI × HappyWan × 阿里云 …/知乎知学堂大模型挑战赛：复杂表格识别与内容理解/EasyEDA Spark 2026/新加坡具身 AI 挑战赛 · 制造业 2026/IRIS 5 手语 AI 黑客松(12-31)、YAI 新加坡青年 AI 黑客松 26/27 赛季/Lockdown：AI 编程 Agent 越狱挑战/Virtax Holiday Hackathon(01-02)、智赋香江 AI 智能体应用大赛/华为算法挑战赛第 40 期：大规模推理请求内核图在…/宜春 AIGC 创作大赛/ASIA HACKATHON 2027/Winter Data Science Hacka…(01-03)、Build on SGLang 线上黑客松/CADDATHON/Bruno Product Hackathon 2…/NSM AI for Science Hackat…/BeyondTomorrow Summit Cha…(01-04)、Google 工程智能体挑战赛 Physical-…(01-05)、NFL Big Data Bowl 2027/Bytex 开源量化交易引擎黑客松/Pi Next Hackathon(01-06)等陆续截止，欲报名请尽快。",
   "sourceStatus": {
     "h123": "ok",
     "aibetas": "ok",
-    "devpost": "fail:https://devpost.com/hackathons -> 403",
+    "devpost": "ok",
     "kaggle": "ok",
     "waytoagi": "ok"
   },
@@ -32,28 +32,6 @@
       "cost": "报名免费；生成积分部分平台赠送，≈0-300元；约 1 周",
       "res": "¥50万奖池 + 阿里云算力券 + 平台流量（高额奖需 100 万有效赞，实为流量门槛）",
       "req": "个人/团队；用指定工具生成 AI 视频；奖金与传播数据挂钩，细看官方规则",
-      "free": 1
-    },
-    {
-      "name": "2026 AIGC 和氏璧奖短视频创作大赛",
-      "orgType": "gov",
-      "studentOnly": false,
-      "org": "邯郸市文广旅局、邯郸市文旅集团",
-      "prize": "¥45 万",
-      "pv": 45,
-      "ddl": "2026-12-28",
-      "cat": "视频",
-      "region": "国内",
-      "form": "线上",
-      "tags": [
-        "AI视频",
-        "1-3分钟",
-        "免费报名"
-      ],
-      "link": "https://szb.handannews.com.cn/wbpaper/pc/content/202611/26/content_307640.html",
-      "cost": "报名免费（官方明确）；AI 工具自备，≈0-200元；约 3-5 天",
-      "res": "¥45万奖金 + 官方证书 + 邯郸文旅渠道展播",
-      "req": "面向全球作者；1-3 分钟 AIGC 短视频；主题贴合邯郸文旅/成语文化",
       "free": 1
     },
     {
@@ -586,22 +564,23 @@
     {
       "name": "HackTheFashion Global'26",
       "orgType": "media",
-      "studentOnly": false,
+      "studentOnly": true,
       "org": "HackTheFashion",
       "prize": "$5000",
       "pv": 3.5,
-      "ddl": "2026-12-31",
+      "ddl": "2027-01-21",
       "cat": "黑客松",
       "region": "国际",
       "form": "线上",
       "tags": [
         "时尚电商",
-        "AI"
+        "AI",
+        "仅学生"
       ],
       "link": "https://hackthefashion-global-26.devpost.com/",
-      "cost": "报名免费，≈0；约 1-3 周",
-      "res": "$5000现金 + 时尚/电商行业曝光",
-      "req": "开发者；时尚电商 + AI 应用；线上提交；2026-12-31 截止",
+      "cost": "免费线上；仅学生且达法定年龄；API免费额度申请已关闭，后续或需自备API",
+      "res": "$5,000现金（$2,500/$2,000/$500）+获奖展示",
+      "req": "仅全球在校学生；基于Clothsy AI Virtual Try-On API构建时尚应用；交代码、说明、截图、1-3分钟视频与测试入口；Devpost注册/提交延期至2027-01-21",
       "free": 1
     },
     {
@@ -1405,29 +1384,6 @@
       "cost": "报名免费；线上 48 小时、赛期内须新建开源项目；≈0",
       "res": "$3,000+现金（总冠军$1千、四赛道各$400、Best Break $400，随赞助增长）+ 参赛证书 + 可选 4 小时攻防窗口",
       "req": "全球 18 岁以上；1-4 人组队可单人；四赛道（Break/Defend/Agents for security/Agent supply chain）；须交 MIT/Apache-2.0 公开 GitHub 仓库与≤3分钟演示视频；2027-01-17 12:00 CET 截止",
-      "free": 1
-    },
-    {
-      "name": "可灵AI Kling 4.5 Preview 动作大片创作赛",
-      "orgType": "corp",
-      "studentOnly": false,
-      "org": "可灵AI（快手）",
-      "prize": "金奖$1万+20万灵感值；银奖3×$5千+10万灵感值；铜奖10×2万灵感值（铜奖无现金）",
-      "pv": 17.5,
-      "ddl": "2026-12-28",
-      "cat": "视频",
-      "region": "国内",
-      "form": "线上",
-      "tags": [
-        "AI视频",
-        "动作大片",
-        "Kling4.5",
-        "需英文字幕"
-      ],
-      "link": "https://klingai.com/app/activity-zone/brand-activity?id=961114415074906138",
-      "cost": "报名免费；Kling 4.5 生成积分有免费额度，自备≈0-200元；约2周",
-      "res": "金奖$1万现金+20万灵感值、银奖3名各$5千+10万灵感值、铜奖10名各2万灵感值（铜奖无现金）；须配英文字幕并在片尾加统一结尾视频",
-      "req": "全球创作者，个人/团队；以动作场面为核心的原创短片，须主要用Kling 4.5 Preview生成；≥45秒、MP4/MOV≥1080P、配准确英文字幕；须官网投稿（仅社交平台发布无评选资格）；2026-12-28截止",
       "free": 1
     },
     {
@@ -2515,29 +2471,6 @@
       "free": 1
     },
     {
-      "name": "DragonX Global Silicon Challenge 2027",
-      "orgType": "other",
-      "studentOnly": false,
-      "org": "DragonX Systems（Unstop）",
-      "prize": "₹10万现金（约¥0.84万）+最高$44,800赞助软件授权（非现金）+VLSI岗位直通面试",
-      "pv": 0.84,
-      "ddl": "2026-12-29",
-      "cat": "开发",
-      "region": "国际",
-      "form": "线上",
-      "tags": [
-        "芯片设计",
-        "VLSI",
-        "含软件授权",
-        "三阶段"
-      ],
-      "link": "https://unstop.com/competitions/dragonx-global-silicon-challenge-2027-international-chip-design-hackathon-dragonx-systems-1862790",
-      "cost": "免费线上报名；需芯片设计/VLSI基础与仿真环境；三阶段约1个月",
-      "res": "₹100,000现金（约¥0.84万）+最高$44,800赞助软件授权（非现金，不计入pv）+Pre-Placement VLSI岗位直通面试",
-      "req": "面向芯片设计/VLSI方向学生与工程师（非仅学生），2-5人组队；12-29 23:59 IST前完成Onboarding、12-30公布赛题、01-03交8-10页架构方案，入围后01-12至01-31完成设计与仿真验证",
-      "free": 1
-    },
-    {
       "name": "Future AGI Hacks",
       "orgType": "other",
       "studentOnly": false,
@@ -2761,9 +2694,13 @@
         "生物医疗",
         "自动核验"
       ],
-      "link": "https://hack123.henryht.sh/h/ventured-hackathon-shanghai-2027",
+      "link": "https://watcha.cn/activities/activity-3w5p1zYzrHn5DG8y",
       "orgType": "other",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-01-19 截止）",
+      "res": "现金共 80,000 元（硬件赛道 25,000/15,000/10,000 元；生物医疗赛道 15,000/10,000/5,000 元），另设港科赛道 3 个全额课程奖学金及港科大百万奖金创业大赛上海复赛直通资格",
+      "req": "VentureD 联合香港科技大学上海中心，携手 TiDB、德适科技与智诊科技在上海徐汇举办的 3 天线下黑客松，设硬件、未来空间与生物医疗三大赛道。鼓励结合 AI、Vibe Coding 与产业技术资源完成原型开发；除硬件与生物医疗现金赛道外，港科赛道优胜者可获 3 个全额课程奖学金，并直通港科大百万奖金创业大赛上海赛区复赛",
+      "free": 1
     },
     {
       "name": "Preply × OpenAI × AWS Hackathon",
@@ -2782,9 +2719,13 @@
         "教育",
         "自动核验"
       ],
-      "link": "https://hack123.henryht.sh/h/preply-openai-aws-hackathon-barcelona-2027",
+      "link": "https://luma.com/93yzrg3i",
       "orgType": "corp",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-12 截止）",
+      "res": "总奖池 €12,000（一等奖 €8,000 + Preply 面试直通、二等奖 €2,500、三等奖 €1,500），每队均提供 OpenAI API 额度",
+      "req": "Preply 联合 OpenAI 与 AWS 在巴塞罗那 Preply 总部举办的 1.5 天线下黑客松，聚焦用最新大模型与云基础设施打造个性化教育应用，约 100 名开发者入选。周五傍晚由 Preply 与 OpenAI 主题演讲开场，两天全程提供三方工程师现场指导与每队 OpenAI API 额度；3—5 人组队（可提前组队或现场组队），免费报名审核制",
+      "free": 1
     },
     {
       "name": "Monad Blitz @Shenzhen V3",
@@ -2803,15 +2744,19 @@
         "智能体",
         "自动核验"
       ],
-      "link": "https://hack123.henryht.sh/h/monad-blitz-shenzhen-v3-2027",
+      "link": "https://luma.com/w1u1pop2",
       "orgType": "other",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-01-09 截止）",
+      "res": "现金 1,500 美元（一等奖 $600、二等奖 $500、三等奖 $400），前三名另获定制 Monad 机械键盘",
+      "req": "OpenBuild 与 Monad Foundation 在深圳联合举办的一日线下黑客松，围绕高性能并行 EVM 链 Monad 探索 AI Agent 与链上应用结合，适合 Web2 与 Web3 开发者快速上手。上午 09:30 由 Monad DevRel 现场讲解并行执行并实操部署合约至 Monad Testnet，下午 12:00—18:30 高强度编码/Vibe-coding 突击，晚上 19:00 现场 Demo 投票颁奖；每队最多 3 人，现场免费提供三餐，报名审核制",
+      "free": 1
     },
     {
       "name": "Agents & APIs Hackathon London",
       "org": "Anthropic（Claude）与 Postman 在伦敦",
       "prize": "现金 £11,700（一等奖 £6,600、二等奖 £3,300、三等奖 £1,800），每支获奖队另获一年期 Postman Team 计划",
-      "pv": 0,
+      "pv": 10.64,
       "ddl": "2027-02-27",
       "cat": "开发",
       "region": "国际",
@@ -2824,9 +2769,13 @@
         "API",
         "自动核验"
       ],
-      "link": "https://hack123.henryht.sh/h/agents-apis-london-2027",
+      "link": "https://luma.com/anthropic-postman-LDN-hack",
       "orgType": "corp",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-27 截止）",
+      "res": "现金 £11,700（一等奖 £6,600、二等奖 £3,300、三等奖 £1,800），每支获奖队另获一年期 Postman Team 计划",
+      "req": "Anthropic（Claude）与 Postman 在伦敦联合举办的一日线下 AI 智能体黑客松，围绕 Postman Agent Mode 与 Claude Code 构建可上生产环境的真实应用。早上 9:30 开门含早午餐，10:15 主题分享后全天高强度开发，17:00 演示评审、19:00 颁奖；现场有 Anthropic 与 Postman 工程师导师答疑；2—4 人组队，单人可提前在 Discord 找队友，Luma 免费报名审核制",
+      "free": 1
     },
     {
       "name": "Dell × NVIDIA 本地 AI 黑客松华盛顿站",
@@ -2845,9 +2794,13 @@
         "硬件",
         "自动核验"
       ],
-      "link": "https://hack123.henryht.sh/h/dell-nvidia-gb10-local-ai-hackathon-dc-2027",
+      "link": "https://luma.com/eqvjlsp7",
       "orgType": "corp",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-01-23 截止）",
+      "res": "一等奖 Dell Pro Max with GB10 工作站整机、二等奖 Dell 14 英寸便携显示器（P1425）、三等奖 Dell 键鼠套装（现场发放）",
+      "req": "Dell Technologies 与 NVIDIA 联合主办、BuilderBase 承办的本地 AI 巡回黑客松华盛顿站，现场提供 40 台 Dell Pro Max with GB10 工作站，一天内交付 100% 本地推理的企业业务智能体。要求基于 NemoClaw + OpenClaw + OpenShell 全本地推理（运行时不得调用云端 LLM），通过 OpenClaw 接入 Slack、Discord 或 Telegram 处理真实业务流程；代码须提交至公开 GitHub 仓库，建议自带 U 盘/移动硬盘拷贝模型",
+      "free": 1
     },
     {
       "name": "European Defense Tech Hackathon – Delft",
@@ -2868,7 +2821,11 @@
       ],
       "link": "https://hack123.henryht.sh/h/edth-delft-2027",
       "orgType": "intl",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-04-09 截止）",
+      "res": "官方页暂未公布具体奖池，入选团队周日 Demo Day 面向防务科技投资人、公共部门与行业专家展示",
+      "req": "欧洲防务科技中心（EDTH）在荷兰代尔夫特举办的 3 天线下防务与军民两用科技黑客松，预计汇聚 200+ 名欧洲及国际开发者现场造原型。可选择主办方准备的实战赛题或自带项目，由具备一线经验的导师全程反馈，目标直指真实部署落地；周五 13:00 开赛至周日 17:00 CEST 举行 Demo Day，报名免费但需团队审核",
+      "free": 1
     },
     {
       "name": "European Defense Tech Hackathon – London",
@@ -2889,7 +2846,11 @@
       ],
       "link": "https://hack123.henryht.sh/h/edth-london-2027",
       "orgType": "other",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-05-21 截止）",
+      "res": "官方页暂未公布具体奖池，紧接 5 月 20 日 Rare Founders 伦敦防务 Demo Day 举办，连接投资人与政府生态",
+      "req": "欧洲防务科技中心（EDTH）联合 Rare Founders 与东伦敦大学在伦敦金融城举办的 3 天线下黑客松，200 名工程师与创业者围绕无人机、地面机器人、边缘 AI 与抗干扰通信打造可运行原型。紧接 5 月 20 日伦敦大型防务 Demo Day 举行，聚焦无人机、地面机器人、边缘计算与韧性通信等硬核方向；周五 12:00 开赛至周日 16:00 BST 结束，所有申请由 EDTH 团队审核",
+      "free": 1
     },
     {
       "name": "Grok Build Hackathon Alicante",
@@ -2910,7 +2871,11 @@
       ],
       "link": "https://hack123.henryht.sh/h/grok-build-hackathon-alicante-2027",
       "orgType": "other",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-20 截止）",
+      "res": "现场提供 Grok Build 额度并评选优胜队伍，具体奖金金额未单列",
+      "req": "SpaceXSI 社区大使在西班牙阿利坎特 ULab 组织的 Grok Build 一日线下黑客松，提供开发额度，新手与资深开发者均可到场组队实战。紧凑半日赛制——15:00 签到领额度、15:30 破冰组队、16:00—18:00 两小时集中开发、18:00 每队 3 分钟现场 Demo 并评出优胜者；免费参加，Luma 已有 70 人报名",
+      "free": 1
     },
     {
       "name": "Transform Banking Operations with AI",
@@ -2931,7 +2896,471 @@
       ],
       "link": "https://hack123.henryht.sh/h/wonderful-banking-ai-hackathon-hk-2027",
       "orgType": "other",
-      "studentOnly": false
+      "studentOnly": false,
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-22 截止）",
+      "res": "官方页注明设有优胜奖项与奖励，具体金额暂未公布",
+      "req": "面向金融科技与工程开发者的香港 3 天线下黑客松，围绕真实银行业务场景，使用 Wonderful 平台打造可落地的 AI 智能体方案。三天赛程分工清晰——Day 1 行业嘉宾分享与痛点破题、Day 2 在 Wonderful 专家支持下全天开发、Day 3 演示评奖；评委阵容覆盖汇丰（HSBC）、AWS、麦肯锡、高盛、香港银行学会（HKIB）及 DALA",
+      "free": 1
+    },
+    {
+      "name": "BeyondTomorrow Summit Chapter 02",
+      "orgType": "other",
+      "studentOnly": false,
+      "org": "Beyond Tomorrow Summit",
+      "prize": "$1,750现金（$1,000/$500/$250）",
+      "pv": 1.23,
+      "ddl": "2027-01-04",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "AI应用",
+        "金融科技",
+        "医疗健康",
+        "1-5人"
+      ],
+      "link": "https://beyondtomorrow-summit.devpost.com/",
+      "cost": "免费线上；1-5人团队；约1周冲刺",
+      "res": "$1,750现金（$1,000/$500/$250）",
+      "req": "面向全球达到法定年龄的学生、职场人、研究者与创新者；九赛道任选，交项目说明、GitHub/源码、演示视频与pitch deck；Devpost截止早于官网，按Devpost 2027-01-04执行",
+      "free": 1
+    },
+    {
+      "name": "Build Station: Winter Challenge",
+      "orgType": "other",
+      "studentOnly": false,
+      "org": "Superteam Vietnam",
+      "prize": "$10,000 USDC现金（Open Track $7,000+开发者工具/集成/大学队各$1,000）",
+      "pv": 7,
+      "ddl": "2027-01-16",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上+线下",
+      "tags": [
+        "Solana",
+        "Web3",
+        "7周",
+        "导师辅导"
+      ],
+      "link": "https://vn.superteam.fun/winter-challenge/",
+      "cost": "免费；7周混合制，线上工作坊/导师+胡志明市或岘港线下Build Station；Demo Day差旅自理",
+      "res": "$10,000 USDC：Open Track $7,000、开发者工具$1,000、最佳集成$1,000、最佳大学队$1,000",
+      "req": "面向学生、跨生态开发者与回归Solana团队；Google Form报名，提交可演示产品并入围Demo Day；最佳大学队要求全员为越南高校在读",
+      "free": 1
+    },
+    {
+      "name": "The Sandbox「Steal a…」游戏创作赛",
+      "orgType": "corp",
+      "studentOnly": false,
+      "org": "The Sandbox",
+      "prize": "总奖池$20,000：现金$10,000+合作方奖励/推广$10,000（推广预算非现金）",
+      "pv": 7,
+      "ddl": "2027-01-04",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "游戏",
+        "The Sandbox Studio",
+        "原创或授权IP",
+        "Meshy AI"
+      ],
+      "link": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+      "cost": "免费线上；须用The Sandbox Studio编辑器",
+      "res": "现金$10,000；另$10,000为Meshy/Xsolla权益与前三名推广预算（非现金）",
+      "req": "全球创作者；原创或官方批准IP；作品须围绕Steal/Escape/Defend/Take Back主题，在itch.io提交；官方未标时区，按2027-01-04截止",
+      "free": 1
+    },
+    {
+      "name": "GENESIS Winter 2027",
+      "orgType": "other",
+      "studentOnly": false,
+      "org": "International Association of Software Developers（SmartSNG）",
+      "prize": "$4,000现金（四赛道各$1,000：$800/$100/$100）",
+      "pv": 2.8,
+      "ddl": "2027-01-07",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "Data & AI",
+        "产品设计",
+        "1-5人",
+        "免费"
+      ],
+      "link": "https://genesis.smartsng.dev/en",
+      "cost": "免费线上；1-5人组队，可单人",
+      "res": "$4,000现金，四赛道各$1,000（$800/$100/$100）；付款受赞助商合法渠道限制",
+      "req": "全球开发者/设计师/数据与AI从业者/创业者；选Development、Product、Data & AI或Entrepreneurship赛道；01-07 18:00 UTC+3最终提交",
+      "free": 1
+    },
+    {
+      "name": "HackTheCure 2027",
+      "orgType": "other",
+      "studentOnly": true,
+      "org": "HackTheCure",
+      "prize": "CAD $1,900现金（六赛道各CAD $300+2个社媒奖各CAD $50）",
+      "pv": 0.99,
+      "ddl": "2027-01-03",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "仅学生",
+        "13-18岁",
+        "医疗健康",
+        "新手友好"
+      ],
+      "link": "https://hackthecure.devpost.com/",
+      "cost": "免费线上；13-18岁学生；单人 or 最多4人",
+      "res": "CAD $1,900现金（六赛道各CAD $300+两个社媒奖各CAD $50）",
+      "req": "仅全球13-18岁在校学生；12-27至01-02从零开发，交公开代码库、≤3分钟视频与项目说明；01-03截止",
+      "free": 1
+    },
+    {
+      "name": "NUS FinTech Summit 2027",
+      "orgType": "intl",
+      "studentOnly": true,
+      "org": "NUS Fintech Society（新加坡国立大学）",
+      "prize": "Devpost标非现金奖；两赛道列$2,000/$1,000/$500等值权益，币种与现金性质未明确",
+      "pv": 0,
+      "ddl": "2027-01-13",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上+线下",
+      "tags": [
+        "仅学生",
+        "金融科技",
+        "Ripple",
+        "TigerAI"
+      ],
+      "link": "https://nus-fintech-summit-2027.devpost.com/",
+      "cost": "免费；线上构建+01-13新加坡国立大学现场Final Day，差旅自理",
+      "res": "Devpost标非现金奖；Ripple与TigerAI两赛道各列$2,000/$1,000/$500等值权益，现金性质与币种未明确",
+      "req": "仅在校大学生/高校学生且达法定年龄；2-3人队；交公开GitHub、≤3分钟视频与Telegram联系方式；01-12 17:00 GMT+1截止（北京时间01-13）",
+      "free": 1
+    },
+    {
+      "name": "腾讯云 WorkBuddy AI 实战大赛",
+      "orgType": "corp",
+      "studentOnly": false,
+      "org": "腾讯云",
+      "prize": "产品激励与官方标杆案例/联合发布机会（现金奖池未公布）",
+      "pv": 0,
+      "ddl": "2027-02-22",
+      "cat": "开发",
+      "region": "国内",
+      "form": "线上+线下",
+      "tags": [
+        "AI应用",
+        "个人与企业赛道",
+        "案例征集",
+        "现金未公布"
+      ],
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsnqk6131778.shtml",
+      "cost": "免费案例征集；个人或企业团队",
+      "res": "个人产品激励；企业入选可联合发布、进入官方标杆案例库并登全国决赛舞台（现金未公布）",
+      "req": "须实际使用WorkBuddy取得可验证成效；每人/每队最多3个案例，提交问题背景、关键任务、成效与佐证；2027-02-22截止",
+      "free": 1
+    },
+    {
+      "name": "Learn AR with SPECS Round 3",
+      "orgType": "platform",
+      "studentOnly": false,
+      "org": "Devpost × Snap SPECS",
+      "prize": "$2,500现金（$1,250/$750/$500）",
+      "pv": 1.75,
+      "ddl": "2027-01-26",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "AR",
+        "AI编程Agent",
+        "Lens Studio",
+        "无需眼镜"
+      ],
+      "link": "https://learn-specs.devpost.com/",
+      "cost": "免费线上；无需SPECS眼镜，需可运行Lens Studio的电脑、Node.js、Git与支持skills的编程Agent",
+      "res": "$2,500现金（$1,250/$750/$500）+Devpost Learn徽章",
+      "req": "达法定年龄；须用Devpost Learn skill pack规划、由CLAD在Lens Studio构建新Lens；交<2分钟公开视频、代码库与说明；01-25 17:00 EST截止（北京时间01-26）",
+      "free": 1
+    },
+    {
+      "name": "HackOut! 2027: Technology for Good",
+      "orgType": "other",
+      "studentOnly": true,
+      "org": "BranchOut! Veritas Education Leaders",
+      "prize": "$3,000现金（ Grand Prize $1,000+五类各$300+社区影响$500）",
+      "pv": 2.1,
+      "ddl": "2027-02-01",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "仅学生",
+        "13-18岁",
+        "2-4人",
+        "AI代码≤30%"
+      ],
+      "link": "https://hackout-branchout.devpost.com/",
+      "cost": "免费线上；仅13-18岁高中生；2-4人团队",
+      "res": "$3,000现金（$1,000大奖+五类各$300+社区影响$500）",
+      "req": "每人须填BranchOut表单，未成年需家长同意；01-01至01-31从零开发，AI生成代码≤约30%并披露；交公开代码、≤3分钟视频与说明；02-01 00:00 EST截止（北京时间同日13:00）",
+      "free": 1
+    },
+    {
+      "name": "VibeHack ’27",
+      "orgType": "other",
+      "studentOnly": false,
+      "org": "International Association of Software Developers（SmartSNG.Dev）",
+      "prize": "$600现金（$300/$200/$100；无合法付款渠道时可改非现金或免付）",
+      "pv": 0.42,
+      "ddl": "2027-03-22",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "AI Agent",
+        "单人",
+        "共享免费模型",
+        "18+"
+      ],
+      "link": "https://vibehack.smartsng.dev/",
+      "cost": "免费线上；18+；单人参赛",
+      "res": "$600现金（$300/$200/$100）；无合法付款渠道时可改非现金或免付",
+      "req": "构建接管老机器工作班的AI Agent；共享免费模型，提交后不可修改；英俄双语任务；03-21 20:00 UTC+3截止（北京时间03-22）",
+      "free": 1
+    },
+    {
+      "name": "圣城杯·“Hi邹城”文旅AI创意大赛",
+      "orgType": "gov",
+      "studentOnly": false,
+      "org": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",
+      "prize": "现金合计¥23,500：短视频金5,000/银2,000×2/铜1,000×3/优秀500×5；文创最佳2,000×3/潜力1,000×3",
+      "pv": 2.35,
+      "ddl": "2027-01-10",
+      "cat": "视频",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI视频",
+        "文创设计",
+        "文旅",
+        "入选须转让著作财产权"
+      ],
+      "link": "https://app-h5.litenews.cn/topic/MjAwNTc6YTY0NzA.htm?orgid=181",
+      "cost": "免费；“邹鲁融媒”APP报名投稿；个人或≤5人团队",
+      "res": "现金合计¥23,500+证书/文旅畅玩卡",
+      "req": "面向社会不限年龄专业；文旅短视频30-180秒、1080P、≤200M并配字幕；文创提交效果图；入选须签著作权转让协议；01-10报名截止",
+      "free": 1
+    },
+    {
+      "name": "第五届科幻星球大赛·科幻IP参赛单元",
+      "orgType": "other",
+      "studentOnly": false,
+      "org": "2027中国科幻大会品牌赛事（官方页未列明主办单位）",
+      "prize": "科幻IP单元支持资金¥165万；AIGC科幻短片前三名¥25万/15万/10万",
+      "pv": 165,
+      "ddl": "2027-01-31",
+      "cat": "视频",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI短片",
+        "≥3分钟",
+        "支持资金",
+        "可获官方IP授权"
+      ],
+      "link": "https://www.sfpaward.com/",
+      "cost": "报名费用未明确；全球机构、高校团队与个人",
+      "res": "科幻IP单元支持资金¥165万；AIGC科幻短片≥3分钟，前三名¥25万/15万/10万；可免费获官方IP授权（数量口径不一）",
+      "req": "选科幻游戏/影视/主题创作赛道；AIGC短片须加显式+隐式AI标识并填工具版本；入围对接产业基金与授信；01-31 23:59截止",
+      "free": 1
+    },
+    {
+      "name": "超算互联网「十万卡共创者激励计划」",
+      "orgType": "platform",
+      "studentOnly": false,
+      "org": "超算互联网",
+      "prize": "无现金奖；提供最高亿级Token+千卡时国产算力、模型/智能体免配置直跨与技术服务",
+      "pv": 0,
+      "ddl": "2027-12-31",
+      "cat": "开发",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI4S",
+        "算力",
+        "Token",
+        "资源型"
+      ],
+      "link": "https://events.waytoagi.com/events/%E8%B6%85%E7%AE%97%E4%BA%92%E8%81%94%E7%BD%91-%E5%8D%81%E4%B8%87%E5%8D%A1%E5%85%B1%E5%88%9B%E8%80%85%E6%BF%80%E5%8A%B1%E8%AE%A1%E5%88%92-e_1505a70ab6",
+      "cost": "免费申请；注册并提交方案审核",
+      "res": "最高亿级Token+千卡时国产算力；1500+模型/200+智能体免配置直跨；异构移植与调优服务；现金激励任务优先派发",
+      "req": "面向高校/科研院所研究者、独立开发者、创业团队与社区；选AI4S、AI Infra、MaaS、科学智能体或科学AIGC主题，说明问题、复现方法与算力需求",
+      "free": 1
+    },
+    {
+      "name": "书生·端砚 科研共创计划",
+      "orgType": "gov",
+      "studentOnly": false,
+      "org": "上海人工智能实验室",
+      "prize": "无现金奖信息；提供模型、工具与算力资源（额度未公布）",
+      "pv": 0,
+      "ddl": "2027-12-31",
+      "cat": "数据",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI4S",
+        "科研",
+        "算力",
+        "资源型"
+      ],
+      "link": "https://discovery-home.intern-ai.org.cn/home/event/research/index.html",
+      "cost": "费用未明确；主办方自有渠道申请",
+      "res": "模型、工具与算力资源（额度未公布）",
+      "req": "面向自然科学、工程与交叉学科科研人员；通过上海AI实验室书生·端砚官方渠道提交科研共创方案",
+      "free": 1
+    },
+    {
+      "name": "“AI北京”城市公共品牌IP共创大赛",
+      "orgType": "gov",
+      "studentOnly": false,
+      "org": "北京国际设计周组委会、北京反侵权假冒联盟",
+      "prize": "每赛道金5万/银1万×2/铜3,500×3；两赛道主奖现金合计¥18.1万，另设专项奖2,000元/项",
+      "pv": 18.1,
+      "ddl": "2027-04-15",
+      "cat": "视频",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI图文",
+        "AI影像",
+        "文创IP",
+        "免费"
+      ],
+      "link": "https://aibj.caasa.org.cn/",
+      "cost": "全程免费；邮件投稿",
+      "res": "每赛道金5万/银1万×2/铜3,500×3；两赛道主奖现金合计¥18.1万，专项奖另计；版权存证会员与产业对接",
+      "req": "机构/个人/市民/青少年均可，在校学生团队须指导教师；AI图文/影像/文创方案；图片2479×3508px，影像90秒-30分钟；获奖作品授予主办方5年境内商业专有许可；04-15 24:00截止",
+      "free": 1
+    },
+    {
+      "name": "2027 花园漫谷 OPC 社区 AI 创作赛",
+      "orgType": "gov",
+      "studentOnly": false,
+      "org": "张家口市下花城区人民政府、花园漫谷 OPC 社区",
+      "prize": "总奖池价值¥10万（现金+订单+算力/空间/导师/展映权益；现金金额未单列）",
+      "pv": 0,
+      "ddl": "2026-12-31",
+      "cat": "开发",
+      "region": "国内",
+      "form": "线下",
+      "tags": [
+        "AIGC影视",
+        "互动影游",
+        "产业命题",
+        "7天驻场"
+      ],
+      "link": "https://huayuanopc.star-stack.cn/",
+      "cost": "计划免报名费；01-09至01-15张家口下花园7天驻场，营地食宿/创作空间，往返交通与个人消费自理",
+      "res": "总奖池价值¥10万：现金+真实订单+算力/空间/导师/展映权益；现金金额未单列",
+      "req": "AI创作者/团队/独立开发者/游戏制作人；AIGC影视、叙事互动影游或真实产业命题三选一；12-31报名截止，01-04公布入围",
+      "free": 1
+    },
+    {
+      "name": "2026 镇江首届 AIGC 视频创作大赛",
+      "orgType": "gov",
+      "studentOnly": false,
+      "org": "镇江高新区管委会、镇江市文广旅局等六部门",
+      "prize": "现金合计¥7万（税前）：一等1.5万+文旅特别奖1.5万+二等1万×2+三等5千×3+大学生特别奖5千×3；另送积分",
+      "pv": 7,
+      "ddl": "2026-12-31",
+      "cat": "视频",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI视频",
+        "Action平台≥60%",
+        "送500积分",
+        "税前"
+      ],
+      "link": "https://www.actiontv.cn/event/26fb4cbacba3495b88b8188f98c26f4f",
+      "cost": "免费；报名送500 Action积分（30天有效，不可提现）",
+      "res": "现金合计¥7万（税前）+积分/证书/展播/实习机会",
+      "req": "全社会可报；≥1分钟MP4/MOV；图片/视频/音频≥60%须由Action创作并公开画布；页面顶部报名结束11-30但正文征集至12-31，按官方明确投稿截止12-31 23:59执行并建议尽早确认",
+      "free": 1
+    },
+    {
+      "name": "“用AI讲好潍坊故事”潍坊AIGC创意视频大赛",
+      "orgType": "media",
+      "studentOnly": false,
+      "org": "潍坊市融媒体中心、潍坊银行",
+      "prize": "一/二/三等奖含奖金（金额未公布）+文创礼品与全平台展播",
+      "pv": 0,
+      "ddl": "2026-12-31",
+      "cat": "视频",
+      "region": "国内",
+      "form": "线上",
+      "tags": [
+        "AI视频",
+        "城市文旅",
+        "30-180秒",
+        "奖金未公布"
+      ],
+      "link": "https://www.wfcmw.cn/334165/2026/11/45559397.html",
+      "cost": "免费；邮箱投稿",
+      "res": "一/二/三等奖含奖金（金额未公布）+文创礼品与城市宣传素材库展播",
+      "req": "不限年龄职业地域；30-180秒、1080P、16:9、≤500MB；原创首发、最多3件，交AI说明与100字简介；12月底截止",
+      "free": 1
+    },
+    {
+      "name": "Predicting Employee Attrition (Playground Series S6E12)",
+      "orgType": "platform",
+      "studentOnly": false,
+      "org": "Kaggle",
+      "prize": "前三名Kaggle周边（无现金；每人每系列仅获赠一次）",
+      "pv": 0,
+      "ddl": "2026-12-31",
+      "cat": "数据",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "表格数据",
+        "ROC-AUC",
+        "Swag",
+        "新手友好"
+      ],
+      "link": "https://www.kaggle.com/competitions/playground-series-s6e12",
+      "cost": "免费；Kaggle账号；轻量表格ML约1-2周",
+      "res": "前三名Kaggle周边（无现金；每人每系列仅获赠一次）",
+      "req": "预测员工离职概率，按ROC-AUC评分；提交id/attrition概率CSV；12-31 23:59 UTC最终截止",
+      "free": 1
+    },
+    {
+      "name": "The Pokémon Company - PTCG AI Battle Challenge Playground",
+      "orgType": "platform",
+      "studentOnly": false,
+      "org": "The Pokémon Company × Kaggle",
+      "prize": "前五名每队成员Kaggle周边（无现金）",
+      "pv": 0,
+      "ddl": "2027-01-08",
+      "cat": "数据",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "强化学习",
+        "游戏智能体",
+        "Swag",
+        "模拟器"
+      ],
+      "link": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
+      "cost": "免费；Kaggle账号；需本地训练/强化学习",
+      "res": "前五名每队成员Kaggle周边（无现金）",
+      "req": "训练Pokémon TCG AI Agent；每日5次提交、仅最新2个有效；交≤197.7MiB tar.gz（main.py+deck.csv）；01-01报名、01-08最终提交",
+      "free": 1
     }
   ],
   "DETAIL": {
@@ -2939,12 +3368,6 @@
       "cost": "报名免费；生成积分部分平台赠送，≈0-300元；约 1 周",
       "res": "¥50万奖池 + 阿里云算力券 + 平台流量（高额奖需 100 万有效赞，实为流量门槛）",
       "req": "个人/团队；用指定工具生成 AI 视频；奖金与传播数据挂钩，细看官方规则",
-      "free": 1
-    },
-    "2026 AIGC 和氏璧奖短视频创作大赛": {
-      "cost": "报名免费（官方明确）；AI 工具自备，≈0-200元；约 3-5 天",
-      "res": "¥45万奖金 + 官方证书 + 邯郸文旅渠道展播",
-      "req": "面向全球作者；1-3 分钟 AIGC 短视频；主题贴合邯郸文旅/成语文化",
       "free": 1
     },
     "微博短剧年度 AI 创作大赛【微博 AI 片场】": {
@@ -3092,9 +3515,9 @@
       "free": 1
     },
     "HackTheFashion Global'26": {
-      "cost": "报名免费，≈0；约 1-3 周",
-      "res": "$5000现金 + 时尚/电商行业曝光",
-      "req": "开发者；时尚电商 + AI 应用；线上提交；2026-12-31 截止",
+      "cost": "免费线上；仅学生且达法定年龄；API免费额度申请已关闭，后续或需自备API",
+      "res": "$5,000现金（$2,500/$2,000/$500）+获奖展示",
+      "req": "仅全球在校学生；基于Clothsy AI Virtual Try-On API构建时尚应用；交代码、说明、截图、1-3分钟视频与测试入口；Devpost注册/提交延期至2027-01-21",
       "free": 1
     },
     "Cloud9 × JetBrains：Sky's The Limit Hackathon 2026": {
@@ -3311,12 +3734,6 @@
       "cost": "报名免费；线上 48 小时、赛期内须新建开源项目；≈0",
       "res": "$3,000+现金（总冠军$1千、四赛道各$400、Best Break $400，随赞助增长）+ 参赛证书 + 可选 4 小时攻防窗口",
       "req": "全球 18 岁以上；1-4 人组队可单人；四赛道（Break/Defend/Agents for security/Agent supply chain）；须交 MIT/Apache-2.0 公开 GitHub 仓库与≤3分钟演示视频；2027-01-17 12:00 CET 截止",
-      "free": 1
-    },
-    "可灵AI Kling 4.5 Preview 动作大片创作赛": {
-      "cost": "报名免费；Kling 4.5 生成积分有免费额度，自备≈0-200元；约2周",
-      "res": "金奖$1万现金+20万灵感值、银奖3名各$5千+10万灵感值、铜奖10名各2万灵感值（铜奖无现金）；须配英文字幕并在片尾加统一结尾视频",
-      "req": "全球创作者，个人/团队；以动作场面为核心的原创短片，须主要用Kling 4.5 Preview生成；≥45秒、MP4/MOV≥1080P、配准确英文字幕；须官网投稿（仅社交平台发布无评选资格）；2026-12-28截止",
       "free": 1
     },
     "Cosmo Hacks 2026": {
@@ -3601,12 +4018,6 @@
       "req": "全球开发者开放、新手友好，单人或多至4人组队；用CoinStats REST API或MCP Server构建并提交公开GitHub仓库、README徽章与≤3分钟演示视频；01-19报名截止、02-15提交截止",
       "free": 1
     },
-    "DragonX Global Silicon Challenge 2027": {
-      "cost": "免费线上报名；需芯片设计/VLSI基础与仿真环境；三阶段约1个月",
-      "res": "₹100,000现金（约¥0.84万）+最高$44,800赞助软件授权（非现金，不计入pv）+Pre-Placement VLSI岗位直通面试",
-      "req": "面向芯片设计/VLSI方向学生与工程师（非仅学生），2-5人组队；12-29 23:59 IST前完成Onboarding、12-30公布赛题、01-03交8-10页架构方案，入围后01-12至01-31完成设计与仿真验证",
-      "free": 1
-    },
     "Future AGI Hacks": {
       "cost": "免费线上参赛；1-4人组队；约3周",
       "res": "$5,000总奖池+01-09至10导师辅导与初筛+01-16线上决赛展示",
@@ -3714,6 +4125,126 @@
       "res": "官方页注明设有优胜奖项与奖励，具体金额暂未公布",
       "req": "面向金融科技与工程开发者的香港 3 天线下黑客松，围绕真实银行业务场景，使用 Wonderful 平台打造可落地的 AI 智能体方案。三天赛程分工清晰——Day 1 行业嘉宾分享与痛点破题、Day 2 在 Wonderful 专家支持下全天开发、Day 3 演示评奖；评委阵容覆盖汇丰（HSBC）、AWS、麦肯锡、高盛、香港银行学会（HKIB）及 DALA",
       "free": 1
+    },
+    "BeyondTomorrow Summit Chapter 02": {
+      "cost": "免费线上；1-5人团队；约1周冲刺",
+      "res": "$1,750现金（$1,000/$500/$250）",
+      "req": "面向全球达到法定年龄的学生、职场人、研究者与创新者；九赛道任选，交项目说明、GitHub/源码、演示视频与pitch deck；Devpost截止早于官网，按Devpost 2027-01-04执行",
+      "free": 1
+    },
+    "Build Station: Winter Challenge": {
+      "cost": "免费；7周混合制，线上工作坊/导师+胡志明市或岘港线下Build Station；Demo Day差旅自理",
+      "res": "$10,000 USDC：Open Track $7,000、开发者工具$1,000、最佳集成$1,000、最佳大学队$1,000",
+      "req": "面向学生、跨生态开发者与回归Solana团队；Google Form报名，提交可演示产品并入围Demo Day；最佳大学队要求全员为越南高校在读",
+      "free": 1
+    },
+    "The Sandbox「Steal a…」游戏创作赛": {
+      "cost": "免费线上；须用The Sandbox Studio编辑器",
+      "res": "现金$10,000；另$10,000为Meshy/Xsolla权益与前三名推广预算（非现金）",
+      "req": "全球创作者；原创或官方批准IP；作品须围绕Steal/Escape/Defend/Take Back主题，在itch.io提交；官方未标时区，按2027-01-04截止",
+      "free": 1
+    },
+    "GENESIS Winter 2027": {
+      "cost": "免费线上；1-5人组队，可单人",
+      "res": "$4,000现金，四赛道各$1,000（$800/$100/$100）；付款受赞助商合法渠道限制",
+      "req": "全球开发者/设计师/数据与AI从业者/创业者；选Development、Product、Data & AI或Entrepreneurship赛道；01-07 18:00 UTC+3最终提交",
+      "free": 1
+    },
+    "HackTheCure 2027": {
+      "cost": "免费线上；13-18岁学生；单人 or 最多4人",
+      "res": "CAD $1,900现金（六赛道各CAD $300+两个社媒奖各CAD $50）",
+      "req": "仅全球13-18岁在校学生；12-27至01-02从零开发，交公开代码库、≤3分钟视频与项目说明；01-03截止",
+      "free": 1
+    },
+    "NUS FinTech Summit 2027": {
+      "cost": "免费；线上构建+01-13新加坡国立大学现场Final Day，差旅自理",
+      "res": "Devpost标非现金奖；Ripple与TigerAI两赛道各列$2,000/$1,000/$500等值权益，现金性质与币种未明确",
+      "req": "仅在校大学生/高校学生且达法定年龄；2-3人队；交公开GitHub、≤3分钟视频与Telegram联系方式；01-12 17:00 GMT+1截止（北京时间01-13）",
+      "free": 1
+    },
+    "腾讯云 WorkBuddy AI 实战大赛": {
+      "cost": "免费案例征集；个人或企业团队",
+      "res": "个人产品激励；企业入选可联合发布、进入官方标杆案例库并登全国决赛舞台（现金未公布）",
+      "req": "须实际使用WorkBuddy取得可验证成效；每人/每队最多3个案例，提交问题背景、关键任务、成效与佐证；2027-02-22截止",
+      "free": 1
+    },
+    "Learn AR with SPECS Round 3": {
+      "cost": "免费线上；无需SPECS眼镜，需可运行Lens Studio的电脑、Node.js、Git与支持skills的编程Agent",
+      "res": "$2,500现金（$1,250/$750/$500）+Devpost Learn徽章",
+      "req": "达法定年龄；须用Devpost Learn skill pack规划、由CLAD在Lens Studio构建新Lens；交<2分钟公开视频、代码库与说明；01-25 17:00 EST截止（北京时间01-26）",
+      "free": 1
+    },
+    "HackOut! 2027: Technology for Good": {
+      "cost": "免费线上；仅13-18岁高中生；2-4人团队",
+      "res": "$3,000现金（$1,000大奖+五类各$300+社区影响$500）",
+      "req": "每人须填BranchOut表单，未成年需家长同意；01-01至01-31从零开发，AI生成代码≤约30%并披露；交公开代码、≤3分钟视频与说明；02-01 00:00 EST截止（北京时间同日13:00）",
+      "free": 1
+    },
+    "VibeHack ’27": {
+      "cost": "免费线上；18+；单人参赛",
+      "res": "$600现金（$300/$200/$100）；无合法付款渠道时可改非现金或免付",
+      "req": "构建接管老机器工作班的AI Agent；共享免费模型，提交后不可修改；英俄双语任务；03-21 20:00 UTC+3截止（北京时间03-22）",
+      "free": 1
+    },
+    "圣城杯·“Hi邹城”文旅AI创意大赛": {
+      "cost": "免费；“邹鲁融媒”APP报名投稿；个人或≤5人团队",
+      "res": "现金合计¥23,500+证书/文旅畅玩卡",
+      "req": "面向社会不限年龄专业；文旅短视频30-180秒、1080P、≤200M并配字幕；文创提交效果图；入选须签著作权转让协议；01-10报名截止",
+      "free": 1
+    },
+    "第五届科幻星球大赛·科幻IP参赛单元": {
+      "cost": "报名费用未明确；全球机构、高校团队与个人",
+      "res": "科幻IP单元支持资金¥165万；AIGC科幻短片≥3分钟，前三名¥25万/15万/10万；可免费获官方IP授权（数量口径不一）",
+      "req": "选科幻游戏/影视/主题创作赛道；AIGC短片须加显式+隐式AI标识并填工具版本；入围对接产业基金与授信；01-31 23:59截止",
+      "free": 1
+    },
+    "超算互联网「十万卡共创者激励计划」": {
+      "cost": "免费申请；注册并提交方案审核",
+      "res": "最高亿级Token+千卡时国产算力；1500+模型/200+智能体免配置直跨；异构移植与调优服务；现金激励任务优先派发",
+      "req": "面向高校/科研院所研究者、独立开发者、创业团队与社区；选AI4S、AI Infra、MaaS、科学智能体或科学AIGC主题，说明问题、复现方法与算力需求",
+      "free": 1
+    },
+    "书生·端砚 科研共创计划": {
+      "cost": "费用未明确；主办方自有渠道申请",
+      "res": "模型、工具与算力资源（额度未公布）",
+      "req": "面向自然科学、工程与交叉学科科研人员；通过上海AI实验室书生·端砚官方渠道提交科研共创方案",
+      "free": 1
+    },
+    "“AI北京”城市公共品牌IP共创大赛": {
+      "cost": "全程免费；邮件投稿",
+      "res": "每赛道金5万/银1万×2/铜3,500×3；两赛道主奖现金合计¥18.1万，专项奖另计；版权存证会员与产业对接",
+      "req": "机构/个人/市民/青少年均可，在校学生团队须指导教师；AI图文/影像/文创方案；图片2479×3508px，影像90秒-30分钟；获奖作品授予主办方5年境内商业专有许可；04-15 24:00截止",
+      "free": 1
+    },
+    "2027 花园漫谷 OPC 社区 AI 创作赛": {
+      "cost": "计划免报名费；01-09至01-15张家口下花园7天驻场，营地食宿/创作空间，往返交通与个人消费自理",
+      "res": "总奖池价值¥10万：现金+真实订单+算力/空间/导师/展映权益；现金金额未单列",
+      "req": "AI创作者/团队/独立开发者/游戏制作人；AIGC影视、叙事互动影游或真实产业命题三选一；12-31报名截止，01-04公布入围",
+      "free": 1
+    },
+    "2026 镇江首届 AIGC 视频创作大赛": {
+      "cost": "免费；报名送500 Action积分（30天有效，不可提现）",
+      "res": "现金合计¥7万（税前）+积分/证书/展播/实习机会",
+      "req": "全社会可报；≥1分钟MP4/MOV；图片/视频/音频≥60%须由Action创作并公开画布；页面顶部报名结束11-30但正文征集至12-31，按官方明确投稿截止12-31 23:59执行并建议尽早确认",
+      "free": 1
+    },
+    "“用AI讲好潍坊故事”潍坊AIGC创意视频大赛": {
+      "cost": "免费；邮箱投稿",
+      "res": "一/二/三等奖含奖金（金额未公布）+文创礼品与城市宣传素材库展播",
+      "req": "不限年龄职业地域；30-180秒、1080P、16:9、≤500MB；原创首发、最多3件，交AI说明与100字简介；12月底截止",
+      "free": 1
+    },
+    "Predicting Employee Attrition (Playground Series S6E12)": {
+      "cost": "免费；Kaggle账号；轻量表格ML约1-2周",
+      "res": "前三名Kaggle周边（无现金；每人每系列仅获赠一次）",
+      "req": "预测员工离职概率，按ROC-AUC评分；提交id/attrition概率CSV；12-31 23:59 UTC最终截止",
+      "free": 1
+    },
+    "The Pokémon Company - PTCG AI Battle Challenge Playground": {
+      "cost": "免费；Kaggle账号；需本地训练/强化学习",
+      "res": "前五名每队成员Kaggle周边（无现金）",
+      "req": "训练Pokémon TCG AI Agent；每日5次提交、仅最新2个有效；交≤197.7MiB tar.gz（main.py+deck.csv）；01-01报名、01-08最终提交",
+      "free": 1
     }
   },
   "SCORE": {
@@ -3724,14 +4255,6 @@
       "d": 2,
       "cr": 1,
       "tip": "送1000积分+流量，但50万现金需100万赞，性价比低"
-    },
-    "2026 AIGC 和氏璧奖短视频创作大赛": {
-      "c": 5,
-      "y": 4,
-      "cp": 4,
-      "d": 4,
-      "cr": 0,
-      "tip": "免费报名、门槛低、45万奖金名额多，政府主办靠谱"
     },
     "微博短剧年度 AI 创作大赛【微博 AI 片场】": {
       "c": 4,
@@ -3926,12 +4449,12 @@
       "tip": "开源硬件低竞争，$8.5万，12-31 截止需抓紧"
     },
     "HackTheFashion Global'26": {
-      "c": 4,
+      "c": 3,
       "y": 2,
-      "cp": 4,
+      "cp": 3,
       "d": 4,
       "cr": 0,
-      "tip": "时尚电商细分竞争小，但奖金仅$5000"
+      "tip": "官方延期至01-21且明确仅学生；$5,000现金，但免费API额度申请已关闭"
     },
     "Cloud9 × JetBrains：Sky's The Limit Hackathon 2026": {
       "c": 5,
@@ -3952,10 +4475,10 @@
     "Google 工程智能体挑战赛 Physical-Engineering's Last Exam": {
       "c": 5,
       "y": 5,
-      "cp": 4,
+      "cp": 3,
       "d": 1,
       "cr": 0,
-      "tip": "$40万、仅101队极低竞争，但工程智能体难度极高"
+      "tip": "$40万、当前612队竞争中等，但工程智能体难度极高"
     },
     "Google Quantum AI 可验证量子电路编译竞赛": {
       "c": 5,
@@ -3968,18 +4491,18 @@
     "Name That LLM（判断文本出自哪个大模型）": {
       "c": 5,
       "y": 3,
-      "cp": 3,
+      "cp": 2,
       "d": 4,
       "cr": 0,
-      "tip": "$5万、门槛适中，数据科学友好"
+      "tip": "$5万、当前12,199队竞争激烈；Notebook赛门槛适中"
     },
     "Generalist Gaming Agent 通用游戏智能体赛": {
       "c": 5,
       "y": 3,
-      "cp": 4,
+      "cp": 3,
       "d": 2,
       "cr": 0,
-      "tip": "$5万、强化学习细分，难度偏高"
+      "tip": "$5万、当前4,005队；强化学习细分，难度偏高"
     },
     "NFL Big Data Bowl 2027": {
       "c": 5,
@@ -4040,26 +4563,26 @@
     "Smart Buildings Competition (NeurIPS 2026)": {
       "c": 5,
       "y": 4,
-      "cp": 4,
+      "cp": 3,
       "d": 3,
       "cr": 0,
-      "tip": "NeurIPS学术赛、$4万、仅1050队竞争小，含论文赛道"
+      "tip": "NeurIPS学术赛$4万、当前1,643队；含论文赛道，HVAC泛化门槛中等"
     },
     "SiClink Mouse Visual Reconstruction BCI": {
       "c": 5,
       "y": 3,
-      "cp": 4,
+      "cp": 3,
       "d": 2,
       "cr": 0,
-      "tip": "BCI细分赛、$1万现金、345队竞争小，技术门槛高"
+      "tip": "BCI细分赛$1万现金、当前756队；技术门槛高，税前"
     },
     "Baseball Feature Design Hackathon": {
       "c": 5,
       "y": 3,
-      "cp": 5,
+      "cp": 4,
       "d": 4,
       "cr": 0,
-      "tip": "体育特征工程、$1万、仅79队竞争极小，评审制"
+      "tip": "体育特征工程$1万、当前187队；评审制无榜、需可复现Notebook"
     },
     "百度 AI 未来创作联赛·S5": {
       "c": 5,
@@ -4104,10 +4627,10 @@
     "PetFinder.my - AI Fur Good": {
       "c": 5,
       "y": 4,
-      "cp": 5,
+      "cp": 3,
       "d": 3,
       "cr": 0,
-      "tip": "Kaggle公益AI赛$5万、仅25队极低竞争、主榜+三类目奖可叠加；需搭可运行系统"
+      "tip": "Kaggle公益AI赛$5万、当前369队；主榜+三类目奖可叠加，需搭可运行系统"
     },
     "魔搭 AI 公开赛 2027": {
       "c": 5,
@@ -4136,10 +4659,10 @@
     "Novartis - Breast Cancer Progression Prediction": {
       "c": 5,
       "y": 4,
-      "cp": 4,
+      "cp": 2,
       "d": 2,
       "cr": 0,
-      "tip": "诺华×Kaggle $5万医疗赛、仅600队竞争小；生存分析+Notebook赛难度高"
+      "tip": "诺华×Kaggle $5万医疗赛、当前4,926队竞争激烈；生存分析+Notebook赛难度高"
     },
     "FlagOS Open Computing Global Challenge (Season 2)": {
       "c": 5,
@@ -4221,14 +4744,6 @@
       "cr": 0,
       "tip": "December Labs $3千+ Agent 安全赛、含 MCP 供应链赛道；48小时需开源"
     },
-    "可灵AI Kling 4.5 Preview 动作大片创作赛": {
-      "c": 4,
-      "y": 4,
-      "cp": 3,
-      "d": 3,
-      "cr": 0,
-      "tip": "可灵AI官方动作大片赛、金奖$1万+20万灵感值；须官网投稿、配英文字幕，银奖3名"
-    },
     "Cosmo Hacks 2026": {
       "c": 5,
       "y": 2,
@@ -4259,7 +4774,7 @@
       "cp": 4,
       "d": 3,
       "cr": 0,
-      "tip": "Kaggle量化赛$1万约233队、冠军独得；需复跑验证+岗位机会，截止日官方仅显示约3个月"
+      "tip": "Kaggle量化赛$1万约374队、冠军独得；需复跑验证+岗位机会，截止日官方仅显示约3个月"
     },
     "2027文博会·国际AI短片大会": {
       "c": 3,
@@ -4605,14 +5120,6 @@
       "cr": 2,
       "tip": "CoinStats四赛道API赛$5万奖池主要为订阅估值、现金仅$2千；前250名免费送Standard额度"
     },
-    "DragonX Global Silicon Challenge 2027": {
-      "c": 5,
-      "y": 3,
-      "cp": 5,
-      "d": 2,
-      "cr": 1,
-      "tip": "DragonX国际芯片设计赛₹10万现金+$44,800软件授权；门槛高且12-29 Onboarding截止"
-    },
     "Future AGI Hacks": {
       "c": 5,
       "y": 3,
@@ -4710,12 +5217,12 @@
       "tip": "Monad Blitz @Shenzhen （自动核验）奖池约¥1.05万；2027-01-09截止，线下国内，费用与细则见主办方页"
     },
     "Agents & APIs Hackathon London": {
-      "c": 5,
-      "y": 2,
+      "c": 4,
+      "y": 3,
       "cp": 3,
       "d": 3,
       "cr": 0,
-      "tip": "Agents & APIs Hackatho（自动核验）奖品以官方为准；2027-02-27截止，线下国际，费用与细则见主办方页"
+      "tip": "Postman×Anthropic伦敦一日赛£11,700现金≈¥10.64万；免费审核、差旅自理，02-27截止"
     },
     "Dell × NVIDIA 本地 AI 黑客松华盛顿站": {
       "c": 5,
@@ -4756,6 +5263,166 @@
       "d": 3,
       "cr": 0,
       "tip": "Transform Banking Oper（自动核验）奖品以官方为准；2027-02-22截止，线下国内，费用与细则见主办方页"
+    },
+    "BeyondTomorrow Summit Chapter 02": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 4,
+      "cr": 0,
+      "tip": "全球线上九赛道$1,750现金、1-5人；Devpost截止早于官网，按01-04执行"
+    },
+    "Build Station: Winter Challenge": {
+      "c": 5,
+      "y": 4,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "Superteam Vietnam 7周Solana冲刺$10,000 USDC+导师；01-16 Demo Day，非仅学生"
+    },
+    "The Sandbox「Steal a…」游戏创作赛": {
+      "c": 5,
+      "y": 4,
+      "cp": 4,
+      "d": 4,
+      "cr": 0,
+      "tip": "The Sandbox游戏Jam现金$10,000+$10,000合作权益/推广；01-04截止，须用官方编辑器"
+    },
+    "GENESIS Winter 2027": {
+      "c": 5,
+      "y": 3,
+      "cp": 4,
+      "d": 4,
+      "cr": 0,
+      "tip": "SmartSNG四赛道$4,000现金、免费1-5人；01-07最终提交，付款受合法渠道限制"
+    },
+    "HackTheCure 2027": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 5,
+      "cr": 0,
+      "tip": "13-18岁学生健康科技赛CAD $1,900现金、新手友好；01-03截止，须从零开发"
+    },
+    "NUS FinTech Summit 2027": {
+      "c": 4,
+      "y": 2,
+      "cp": 3,
+      "d": 4,
+      "cr": 0,
+      "tip": "NUS学生金融科技赛Ripple/TigerAI双赛道；奖项标非现金且币种未明，01-13现场Final Day"
+    },
+    "腾讯云 WorkBuddy AI 实战大赛": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 4,
+      "cr": 1,
+      "tip": "腾讯云官方AI实战案例赛、个人与企业双赛道；产品激励非现金，02-22截止"
+    },
+    "Learn AR with SPECS Round 3": {
+      "c": 5,
+      "y": 3,
+      "cp": 3,
+      "d": 4,
+      "cr": 0,
+      "tip": "Devpost×Snap AR赛$2,500现金、无需眼镜；须用CLAD构建Lens，01-26截止"
+    },
+    "HackOut! 2027: Technology for Good": {
+      "c": 5,
+      "y": 3,
+      "cp": 4,
+      "d": 4,
+      "cr": 0,
+      "tip": "BranchOut高中生公益赛$3,000现金、2-4人；AI代码≤30%，02-01截止"
+    },
+    "VibeHack ’27": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 3,
+      "cr": 0,
+      "tip": "SmartSNG单人AI Agent赛$600、共享免费模型；03-22截止，奖金付款有条件"
+    },
+    "圣城杯·“Hi邹城”文旅AI创意大赛": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 4,
+      "cr": 0,
+      "tip": "邹城文旅AI赛现金¥2.35万、短视频+文创双方向；入选须转让著作财产权，01-10截止"
+    },
+    "第五届科幻星球大赛·科幻IP参赛单元": {
+      "c": 4,
+      "y": 4,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "中国科幻大会品牌赛事IP单元支持资金¥165万；AIGC短片最高25万，01-31截止"
+    },
+    "超算互联网「十万卡共创者激励计划」": {
+      "c": 5,
+      "y": 3,
+      "cp": 4,
+      "d": 3,
+      "cr": 2,
+      "tip": "超算互联网资源型计划：最高亿级Token+千卡时算力+调优服务，无现金奖"
+    },
+    "书生·端砚 科研共创计划": {
+      "c": 5,
+      "y": 3,
+      "cp": 4,
+      "d": 3,
+      "cr": 2,
+      "tip": "上海AI实验室科研共创计划，提供模型/工具/算力资源；无现金奖信息"
+    },
+    "“AI北京”城市公共品牌IP共创大赛": {
+      "c": 5,
+      "y": 3,
+      "cp": 3,
+      "d": 4,
+      "cr": 0,
+      "tip": "AI北京城市IP赛两赛道主奖现金¥18.1万+专项奖；免费，获奖授予5年商业专有许可"
+    },
+    "2027 花园漫谷 OPC 社区 AI 创作赛": {
+      "c": 3,
+      "y": 3,
+      "cp": 4,
+      "d": 3,
+      "cr": 1,
+      "tip": "下花园7天驻场AI创作赛总奖池价值¥10万；现金未单列，交通自理，12-31报名"
+    },
+    "2026 镇江首届 AIGC 视频创作大赛": {
+      "c": 4,
+      "y": 3,
+      "cp": 4,
+      "d": 4,
+      "cr": 2,
+      "tip": "镇江首届AIGC赛现金¥7万税前+报名送500积分；须Action创作≥60%，12-31投稿"
+    },
+    "“用AI讲好潍坊故事”潍坊AIGC创意视频大赛": {
+      "c": 5,
+      "y": 2,
+      "cp": 4,
+      "d": 4,
+      "cr": 0,
+      "tip": "潍坊城市AIGC视频赛免费、奖金金额未公布；12月底截止，须原创首发"
+    },
+    "Predicting Employee Attrition (Playground Series S6E12)": {
+      "c": 5,
+      "y": 1,
+      "cp": 3,
+      "d": 5,
+      "cr": 0,
+      "tip": "Kaggle轻量表格赛、前三名周边无现金；12-31截止，适合新手练手"
+    },
+    "The Pokémon Company - PTCG AI Battle Challenge Playground": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 2,
+      "cr": 0,
+      "tip": "Pokémon TCG AI Agent赛前五名周边无现金；强化学习门槛高，01-08截止"
     }
   }
 }
