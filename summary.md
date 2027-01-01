@@ -1,4 +1,4 @@
-## 为你精选 · 2026-12-30
+## 为你精选 · 2027-01-01
 
 **1. [Nebius AI Builder Hackathon](https://hack123.henryht.sh/h/nebius-ai-builder-hackathon-2027)**（87分）
 > 方向：黑客松 · AI Agent · 开源 · NVIDIA
