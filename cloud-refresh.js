@@ -6,6 +6,7 @@ const fs = require("fs");
 const path = require("path");
 const ROOT = __dirname;
 const DATA_FILE = path.join(ROOT, "data.json");
+const HISTORY_FILE = path.join(ROOT, "push_history.json");
 
 const SOURCES = {
   h123: "https://hack123.henryht.sh/mcp-data.json",
@@ -25,12 +26,23 @@ const WHITE = [
 ];
 const MAX_ADD_PER_DAY = 8;
 
-async function get(url, timeout = 25000) {
-  const r = await fetch(url, { signal: AbortSignal.timeout(timeout), headers: { "User-Agent": "Mozilla/5.0 ai-event-dashboard/1.0" } });
-  if (!r.ok) throw new Error(url + " -> " + r.status);
-  return r;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function get(url, timeout = 25000, retries = 2) {
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const r = await fetch(url, { signal: AbortSignal.timeout(timeout), headers: { "User-Agent": "Mozilla/5.0 ai-event-dashboard/1.0" } });
+      if (!r.ok) throw new Error(url + " -> " + r.status);
+      return r;
+    } catch (e) {
+      lastErr = e;
+      if (attempt < retries) await sleep([500, 1500][attempt] || 1500);
+    }
+  }
+  throw lastErr;
 }
 const todayStr = () => {
+  if (process.env.TODAY_OVERRIDE && /^\d{4}-\d{2}-\d{2}$/.test(process.env.TODAY_OVERRIDE)) return process.env.TODAY_OVERRIDE;
   const d = new Date(Date.now() + 8 * 3600000);
   return d.toISOString().slice(0, 10);
 };
@@ -211,9 +223,55 @@ async function main() {
     const m = req.match(/(?:须用|基于|用|提交|围绕|面向)[^。；]{4,70}/);
     return [x.cat, ...tags].filter(Boolean).join(" · ") + (m ? "；" + m[0].replace(/[，,]$/, "").slice(0, 60) : "");
   };
-  const picks = DATA.filter(x => (SCORE[x.name]?.cr || 0) >= 1 && !x.studentOnly && dayDiff(x.ddl, today) >= 0)
-    .sort((a, b) => scoreOf(b) - scoreOf(a) || a.ddl.localeCompare(b.ddl)).slice(0, 3);
-  const lines = ["## 为你精选 · " + today, ""];
+  // 7 天去重轮换：临期高分解除去重豁免，不足 3 条时按最久未推送 + 分数下限 75 回填
+  const eligible = DATA.filter(x => (SCORE[x.name]?.cr || 0) >= 1 && !x.studentOnly && dayDiff(x.ddl, today) >= 0);
+  const byScore = arr => arr.sort((a, b) => scoreOf(b) - scoreOf(a) || a.ddl.localeCompare(b.ddl));
+  const pruneHistory = h => {
+    for (const d of Object.keys(h)) if (dayDiff(today, d) > 6 || dayDiff(today, d) < 0) delete h[d];
+    return h;
+  };
+  let history = {};
+  try { history = JSON.parse(fs.readFileSync(HISTORY_FILE, "utf8")) || {}; } catch (e) { history = {}; }
+  if (typeof history !== "object" || Array.isArray(history)) history = {};
+  history = pruneHistory(history);
+  const byName = new Map(DATA.map(x => [x.name, x]));
+  const validPushed = names => (Array.isArray(names) ? names : [])
+    .map(n => byName.get(n))
+    .filter(x => x && (SCORE[x.name]?.cr || 0) >= 1 && !x.studentOnly && dayDiff(x.ddl, today) >= 0);
+  const recent7 = new Set();
+  const lastPushed = new Map();
+  for (const d of Object.keys(history).sort((a, b) => a.localeCompare(b))) {
+    const names = history[d];
+    if (Array.isArray(names)) for (const n of names) { recent7.add(n); lastPushed.set(n, d); }
+  }
+  const computeFreshPicks = () => {
+    const urgent = new Set(eligible.filter(x => scoreOf(x) >= 85 && dayDiff(x.ddl, today) <= 3).map(x => x.name));
+    const fresh = byScore(eligible.filter(x => !recent7.has(x.name) || urgent.has(x.name)));
+    const chosen = fresh.slice(0, 3);
+    if (chosen.length < 3) {
+      const used = new Set(chosen.map(x => x.name));
+      const backfill = eligible.filter(x => !used.has(x.name) && scoreOf(x) >= 75)
+        .sort((a, b) => (lastPushed.get(a.name) || "").localeCompare(lastPushed.get(b.name) || "")
+          || scoreOf(b) - scoreOf(a) || a.ddl.localeCompare(b.ddl));
+      chosen.push(...backfill.slice(0, 3 - chosen.length));
+    }
+    return chosen;
+  };
+  const hadPriorHistory = Object.keys(history).some(d => d !== today);
+  const naive = byScore([...eligible]).slice(0, 3);
+  let alreadyPushed = false;
+  let picks;
+  if (Array.isArray(history[today])) {
+    alreadyPushed = true;
+    picks = validPushed(history[today]);
+    if (!picks.length) picks = computeFreshPicks();
+  } else {
+    picks = computeFreshPicks();
+    history[today] = picks.map(x => x.name);
+    fs.writeFileSync(HISTORY_FILE, JSON.stringify(pruneHistory(history), null, 2) + "\n", "utf8");
+  }
+  const rotated = hadPriorHistory && recent7.size > 0 && picks.map(x => x.name).join("\0") !== naive.map(x => x.name).join("\0");
+  const lines = ["## 为你精选 · " + today, "> 口径：不看学生限定 · 送免费积分 · 未截止" + (rotated ? "｜今日轮换推荐" : ""), ""];
   if (picks.length) {
     picks.forEach((x, i) => {
       const badge = addedSet.has(x.name) ? " · 新上" : "";
@@ -230,6 +288,7 @@ async function main() {
   if (bad.length) lines.push("> 来源异常：" + bad.join("、") + "（已容错跳过）");
   const summary = lines.join("\n") + "\n";
   fs.writeFileSync(path.join(ROOT, "summary.md"), summary, "utf8");
-  console.log(JSON.stringify({ date: today, total: DATA.length, added: added.length, removed, corrected, near: near.length, h123Stat, status, addedNames: added }));
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, "already_pushed=" + (alreadyPushed ? 1 : 0) + "\n");
+  console.log(JSON.stringify({ date: today, total: DATA.length, added: added.length, removed, corrected, near: near.length, h123Stat, status, addedNames: added, alreadyPushed, picks: picks.map(x => x.name) }));
 }
 main().catch(e => { console.error(e); process.exit(1); });
