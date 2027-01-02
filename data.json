@@ -1,9 +1,9 @@
 {
-  "version": "2027-01-01",
-  "verifyDate": "2027-01-01",
-  "cutDate": "01-01",
-  "h123Stat": "208 场报名中、本周截止 31 场",
-  "nearText": "YAI 新加坡青年 AI 黑客松 26/27 赛季/Lockdown：AI 编程 Agent 越狱挑战/Virtax Holiday Hackathon(01-02)、智赋香江 AI 智能体应用大赛/华为算法挑战赛第 40 期：大规模推理请求内核图在…/宜春 AIGC 创作大赛/ASIA HACKATHON 2027/Winter Data Science Hacka…(01-03)、Build on SGLang 线上黑客松/CADDATHON/Bruno Product Hackathon 2…/NSM AI for Science Hackat…/BeyondTomorrow Summit Cha…(01-04)、Google 工程智能体挑战赛 Physical-…(01-05)、NFL Big Data Bowl 2027/Bytex 开源量化交易引擎黑客松/Pi Next Hackathon(01-06)、Chroma Awards 第二季/GENESIS Winter 2027/Interloop AI Hackathon(01-07)、开放引力 OPC 先锋挑战赛 · 盐城站 2027/DEEPX NPU Physical AI Cha…/Cloudathon 2027/The Pokémon Company - PTC…(01-08)等陆续截止，欲报名请尽快。",
+  "version": "2027-01-02",
+  "verifyDate": "2027-01-02",
+  "cutDate": "01-02",
+  "h123Stat": "214 场报名中、本周截止 38 场",
+  "nearText": "YAI 新加坡青年 AI 黑客松 26/27 赛季/Lockdown：AI 编程 Agent 越狱挑战/Virtax Holiday Hackathon(01-02)、智赋香江 AI 智能体应用大赛/华为算法挑战赛第 40 期：大规模推理请求内核图在…/宜春 AIGC 创作大赛/ASIA HACKATHON 2027/Winter Data Science Hacka…(01-03)、Build on SGLang 线上黑客松/CADDATHON/Bruno Product Hackathon 2…/NSM AI for Science Hackat…/BeyondTomorrow Summit Cha…(01-04)、Google 工程智能体挑战赛 Physical-…(01-05)、NFL Big Data Bowl 2027/Bytex 开源量化交易引擎黑客松/Pi Next Hackathon(01-06)、Chroma Awards 第二季/GENESIS Winter 2027/Interloop AI Hackathon(01-07)、开放引力 OPC 先锋挑战赛 · 盐城站 2027/DEEPX NPU Physical AI Cha…/Cloudathon 2027/The Pokémon Company - PTC…(01-08)、AI Memory Mini Hackathon …/Monad Blitz @Shenzhen V3(01-09)等陆续截止，欲报名请尽快。",
   "sourceStatus": {
     "h123": "ok",
     "aibetas": "ok",
@@ -4527,6 +4527,108 @@
       "link": "https://hack123.henryht.sh/h/petfinder-ai-fur-good-kaggle-2027",
       "orgType": "platform",
       "studentOnly": false
+    },
+    {
+      "name": "eMerge AI Hackathon 2027",
+      "org": "由 Miami AI Hub",
+      "prize": "各赛道现金奖池 + 4,000 美元 Archie 专项现金奖（$2,500 / $1,000 / $500，可叠加获奖），另赠 eMerge Americas 大会门票与投资人引荐",
+      "pv": 2.8,
+      "ddl": "2027-02-27",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线下",
+      "tags": [
+        "线下",
+        "国际",
+        "AI",
+        "Agent",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/emerge-ai-hackathon-miami-2027",
+      "orgType": "other",
+      "studentOnly": false
+    },
+    {
+      "name": "Decisions Modeling for Greater Philadelphia：C.O.D.E. 费城决策建模黑客松",
+      "org": "Decisions Modeling for Gre",
+      "prize": "总奖池 14,000+ 美元（含 2,500 美元现金：Runpod 赛道 $1,000、AgriGates 赛道 $1,000 / $500；另含最高 $11,500 Runpod 算力额度及 $170 BoxLite Cloud 额度）",
+      "pv": 1.75,
+      "ddl": "2027-02-06",
+      "cat": "数据",
+      "region": "国际",
+      "form": "线下",
+      "tags": [
+        "线下",
+        "国际",
+        "AI",
+        "Agent",
+        "数据",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/decisions-modeling-philadelphia-code-hackathon-2027",
+      "orgType": "other",
+      "studentOnly": false
+    },
+    {
+      "name": "Bengaluru Hacks 2027",
+      "org": "Bengaluru Hacks 2027",
+      "prize": "现金 ₹60,000：冠军 ₹30,000、亚军 ₹20,000、季军 ₹10,000",
+      "pv": 0,
+      "ddl": "2027-01-17",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "线上",
+        "国际",
+        "学生",
+        "AI",
+        "软件开发",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/bengaluru-hacks-2027",
+      "orgType": "other",
+      "studentOnly": false
+    },
+    {
+      "name": "DevSprint India Hackathon",
+      "org": "DevSprint India Hackathon",
+      "prize": "现金 ₹8,000：冠军 ₹5,000、亚军 ₹2,000、季军 ₹1,000（官方横幅另写 ₹7,500）",
+      "pv": 0,
+      "ddl": "2027-02-06",
+      "cat": "开发",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "线上",
+        "国际",
+        "软件开发",
+        "AI",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/devsprint-india-hackathon-2027",
+      "orgType": "platform",
+      "studentOnly": false
+    },
+    {
+      "name": "Teens in AI Global Challenge 2027",
+      "org": "Teens in AI 在 Devpost",
+      "prize": "10 个非现金奖项，全员报名即可免费获赠《AI for Students》及免费 AI 课程",
+      "pv": 0,
+      "ddl": "2027-02-16",
+      "cat": "黑客松",
+      "region": "国际",
+      "form": "线上",
+      "tags": [
+        "线上",
+        "国际",
+        "AI",
+        "公益",
+        "自动核验"
+      ],
+      "link": "https://hack123.henryht.sh/h/teens-in-ai-global-challenge-2027",
+      "orgType": "platform",
+      "studentOnly": false
     }
   ],
   "DETAIL": {
@@ -5440,6 +5542,36 @@
       "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-21 截止）",
       "res": "现金 US$50,000：主赛道 20,000/10,000/5,000，三项类别奖各 5,000",
       "req": "。每队提交一份 Kaggle Writeup，附公开 Notebook、在线演示链接和 3 分钟内演示视频；最终提交截止 2027年2月28日 23:59（UTC），获奖名单 4月30日公布（可能延至 5 月）；官方页未公布组队人数上限；获奖作品将提供给 PetFinder.my 及全球收容所使用",
+      "free": 1
+    },
+    "eMerge AI Hackathon 2027": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-27 截止）",
+      "res": "各赛道现金奖池 + 4,000 美元 Archie 专项现金奖（$2,500 / $1,000 / $500，可叠加获奖），另赠 eMerge Americas 大会门票与投资人引荐",
+      "req": "由 Miami AI Hub 主办、eMerge Americas 支持的迈阿密一日线下 AI 黑客松，聚焦企业级 AI Agent、Copilot 与行业自动化落地，设赛道现金奖池与 4,000 美元 Archie 专项现金奖。面向开发者、设计师、数据科学家、创业者及行业专家，可单人或最多 5 人组队，现场配有技术与行业导师；设企业级 AI（Agent、Copilot、业务流自动化）、旅游科技等三大赛道，参赛者当天可免费使用 Archie 平台构建原型并叠加角逐专项现金奖",
+      "free": 1
+    },
+    "Decisions Modeling for Greater Philadelphia：C.O.D.E. 费城决策建模黑客松": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-06 截止）",
+      "res": "总奖池 14,000+ 美元（含 2,500 美元现金：Runpod 赛道 $1,000、AgriGates 赛道 $1,000 / $500；另含最高 $11,500 Runpod 算力额度及 $170 BoxLite Cloud 额度）",
+      "req": "由 C.O.D.E（Community of Developers & Engineers）在宾夕法尼亚大学 Pennovation Center 举办的费城线下决策建模黑客松，围绕数据、AI、仿真与决策模型解决大费城地区的真实决策问题，总奖池超 14,000 美元。不限开发经验，可使用 AI 或非 AI 方案，围绕中小企业选址、公共交通仿真、非营利资源分配、居民住房与通勤决策或证据型 AI Agent 打造可运行原型；仅限线下参赛，不接受远程提交",
+      "free": 1
+    },
+    "Bengaluru Hacks 2027": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-01-17 截止）",
+      "res": "现金 ₹60,000：冠军 ₹30,000、亚军 ₹20,000、季军 ₹10,000",
+      "req": "。全程线上三轮，第一轮想法提交、第二轮做原型或最小可用产品、第三轮提交 3—5 分钟演示视频；6 个赛道含人工智能与机器学习、生成式 AI 与智能体 AI、网络与移动应用开发、创业与产品创新、网络安全与区块链、开放创新；官方页未公布各轮具体日期",
+      "free": 1
+    },
+    "DevSprint India Hackathon": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-06 截止）",
+      "res": "现金 ₹8,000：冠军 ₹5,000、亚军 ₹2,000、季军 ₹1,000（官方横幅另写 ₹7,500）",
+      "req": "。2月7日单日构建，午夜在 Unstop 选题，当天 23:59（印度时间）前提交项目链接、源码仓库、演示和演示视频；评审 100 分制，创新与原创 25、技术实现 20、功能完整 20、相关性 15、界面体验 10、表达演示 10；须加入官方 WhatsApp 群收通知",
+      "free": 1
+    },
+    "Teens in AI Global Challenge 2027": {
+      "cost": "报名费用以主办方页面为准；线下赛差旅通常自理；自动核验条目，报名前请复核（2027-02-16 截止）",
+      "res": "10 个非现金奖项，全员报名即可免费获赠《AI for Students》及免费 AI 课程",
+      "req": "Teens in AI 在 Devpost 发起的全球青少年线上 AI 黑客松，面向全球 13 岁及以上学生，用 AI 原型解决校园效率、环保与社区真实需求，已有近 800 人报名。零基础新手友好，无需机器学习或软件开发专家背景即可参赛；可围绕智能学习助手、校园流程自动化、本地环境可持续或社会公益议题选择赛道打造可运行原型，报名即解锁免费《AI for Students》电子书与 AI 课程",
       "free": 1
     }
   },
@@ -6659,6 +6791,46 @@
       "d": 3,
       "cr": 0,
       "tip": "PetFinder.my × Kaggle （自动核验）奖池约¥35万；2027-02-21截止，线上国际，费用与细则见主办方页"
+    },
+    "eMerge AI Hackathon 2027": {
+      "c": 5,
+      "y": 3,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "eMerge AI Hackathon 20（自动核验）奖池约¥2.8万；2027-02-27截止，线下国际，费用与细则见主办方页"
+    },
+    "Decisions Modeling for Greater Philadelphia：C.O.D.E. 费城决策建模黑客松": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "Decisions Modeling for（自动核验）奖池约¥1.75万；2027-02-06截止，线下国际，费用与细则见主办方页"
+    },
+    "Bengaluru Hacks 2027": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "Bengaluru Hacks 2027（自动核验）奖品以官方为准；2027-01-17截止，线上国际，费用与细则见主办方页"
+    },
+    "DevSprint India Hackathon": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "DevSprint India Hackat（自动核验）奖品以官方为准；2027-02-06截止，线上国际，费用与细则见主办方页"
+    },
+    "Teens in AI Global Challenge 2027": {
+      "c": 5,
+      "y": 2,
+      "cp": 3,
+      "d": 3,
+      "cr": 0,
+      "tip": "Teens in AI Global Cha（自动核验）奖品以官方为准；2027-02-16截止，线上国际，费用与细则见主办方页"
     }
   }
 }
